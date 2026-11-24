@@ -1,0 +1,352 @@
+/* Full-viewport scroll-driven hero intro: serif opening, 5x2 T2I + 5x2 T2V wall that slides each card
+ * from 4 NFE to 2 NFE, then the darkened wall behind the centered π²-Flow title. */
+
+/* ---------- Floating pill top bar (HiT style) ---------- */
+.pill-bar {
+  position: fixed; top: 14px; left: 50%; transform: translateX(-50%); z-index: 40;
+  width: min(1040px, calc(100vw - 28px)); height: 50px; padding: 0 10px 0 20px;
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.86);
+  backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(15, 27, 51, 0.08);
+  box-shadow: 0 6px 24px rgba(15, 27, 51, 0.07);
+  transition: background .25s ease, border-color .25s ease, color .25s ease;
+}
+.pill-bar.is-dark {
+  background: rgba(12, 15, 24, 0.74);
+  border-color: rgba(255, 255, 255, 0.14);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
+}
+.pill-brand {
+  flex: none; white-space: nowrap;
+  font: 500 19px/1 var(--serif); letter-spacing: -0.02em; text-decoration: none;
+  color: var(--ink); display: inline-flex; align-items: center;
+}
+.pill-bar.is-dark .pill-brand { color: #f8fafc; }
+.pill-actions { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.pill-btn {
+  display: inline-flex; align-items: center; gap: 6px; flex: none; white-space: nowrap;
+  padding: 7px 14px; border-radius: 999px;
+  font: 500 13px/1 var(--sans); text-decoration: none;
+  color: var(--ink); background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(15, 27, 51, 0.12);
+  transition: border-color .15s, background .15s, color .15s;
+}
+.pill-btn:hover { border-color: rgba(15, 27, 51, 0.38); }
+.pill-btn.is-soon { color: var(--faint); cursor: default; }
+.pill-btn small { font-size: 10px; opacity: 0.75; }
+.pill-bar.is-dark .pill-btn {
+  color: #f1f5f9; background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.18);
+}
+.pill-bar.is-dark .pill-btn:hover { border-color: rgba(255, 255, 255, 0.45); }
+.pill-bar.is-dark .pill-btn.is-soon { color: rgba(241, 245, 249, 0.58); }
+
+/* Hide left side-nav while inside the full-bleed intro stage */
+body.in-intro .nav { opacity: 0; pointer-events: none; }
+.nav { transition: opacity .25s ease; }
+nav.top { min-height: 0; height: 0; overflow: hidden; padding: 0; }
+/* Below the side-nav breakpoint the pill bar is the only navigation; the hidden link row would still widen the page on phones. */
+@media (max-width: 1399px) { nav.top { display: none; } }
+.sec { scroll-margin-top: 84px; }
+.intro-stage + main > .sec:first-child { margin-top: 84px; }
+
+/* ---------- Scroll stage ---------- */
+.intro-stage {
+  position: relative;
+  height: 560vh;
+  width: 100%;
+  background: #ffffff;
+}
+.intro-pin {
+  position: sticky; top: 0; height: 100vh; width: 100%; overflow: hidden;
+  background: #ffffff;
+}
+
+.intro-dark-bg {
+  position: absolute; inset: 0; z-index: 1;
+  background: #07090f;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* ---------- Phase 1: Serif main message ---------- */
+.intro-msg {
+  position: absolute; inset: 0; z-index: 6;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  padding: 80px 24px 64px; text-align: center;
+  pointer-events: none;
+}
+.intro-msg-h {
+  margin: 0;
+  font: 400 clamp(44px, 6.2vw, 88px)/1.06 var(--serif);
+  letter-spacing: -0.025em;
+  color: #0f1b33;
+  text-wrap: balance;
+}
+.intro-msg-sub {
+  margin: 22px 0 0;
+  font: 400 clamp(16px, 1.5vw, 20px)/1.45 var(--sans);
+  color: var(--muted);
+}
+/* Stays on from the opening screen through both walls, so the wall reads as something to scroll, not to tap. */
+.intro-scroll-cue {
+  position: absolute; bottom: max(30px, env(safe-area-inset-bottom)); left: 50%; z-index: 7;
+  transform: translateX(-50%);
+  display: flex; flex-direction: column; align-items: center; gap: 12px;
+  font: 400 13px/1 var(--sans); letter-spacing: 0.01em; color: #0f1b33;
+  pointer-events: none; transition: color .25s ease;
+}
+.intro-scroll-cue svg {
+  width: 18px; height: 26px; fill: none; stroke: currentColor; stroke-width: 1.3;
+  stroke-linecap: round; stroke-linejoin: round;
+  animation: intro-bob 1.8s ease-in-out infinite;
+}
+.intro-scroll-cue span { padding: 7px 12px; border-radius: 999px; transition: background .25s ease; }
+.intro-stage.is-dark .intro-scroll-cue { color: #ffffff; gap: 8px; }
+.intro-stage.is-dark .intro-scroll-cue span {
+  background: rgba(8, 10, 16, 0.62);
+  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+}
+.intro-stage.is-dark .intro-scroll-cue svg { filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.95)); }
+@keyframes intro-bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(5px); }
+}
+
+/* ---------- Base 5x2 T2I (top) + 5x2 T2V (bottom) wall ---------- */
+.intro-wall {
+  position: absolute; inset: 0; z-index: 2;
+  display: grid; grid-template-rows: 1.15fr 0.85fr;
+  gap: 10px; padding: 10px 12px;
+  pointer-events: none;
+  will-change: filter, opacity;
+}
+.wall-half {
+  position: relative; overflow: hidden;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  opacity: 0;
+  transform: translateY(20px);
+  will-change: opacity, transform, filter;
+}
+
+.wall-tag {
+  position: absolute; left: 12px; z-index: 4;
+  padding: 5px 10px; border-radius: 999px;
+  font: 500 10.5px/1 var(--mono); letter-spacing: 0.06em; text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.86);
+  background: rgba(8, 10, 16, 0.65);
+  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+.wall-t2i .wall-tag { top: 60px; }
+.wall-t2v .wall-tag { bottom: 10px; }
+
+.wall-card {
+  position: relative;
+  width: 100%; height: 100%;
+  border-radius: 10px; overflow: hidden;
+  background: #141824;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.32);
+}
+.wall-card img,
+.wall-card video {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%; object-fit: cover; display: block;
+}
+.wall-card .layer-4nfe,
+.wall-card .layer-2nfe {
+  will-change: opacity;
+}
+.wall-card .layer-2nfe { opacity: 0; }
+.wall-card .card-nfe-badge {
+  position: absolute; top: 7px; right: 7px; z-index: 3;
+  padding: 3px 7px; border-radius: 999px;
+  font: 500 9.5px/1 var(--mono); letter-spacing: 0.04em;
+  color: #ffffff; background: rgba(6, 8, 14, 0.68);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  opacity: 0; transition: opacity .15s ease;
+}
+.intro-pin.show-card-badge .wall-card .card-nfe-badge { opacity: 1; }
+
+/* ---------- Centered large serif stage caption ---------- */
+.intro-stage-banner {
+  position: absolute; inset: 0; z-index: 5;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  padding: 24px; text-align: center;
+  opacity: 0;
+  pointer-events: none;
+  will-change: opacity, transform;
+}
+.intro-stage-banner::before {
+  content: "";
+  position: absolute;
+  width: min(820px, 92vw); height: 240px;
+  border-radius: 999px;
+  background: radial-gradient(ellipse at center, rgba(6, 8, 14, 0.8) 0%, rgba(6, 8, 14, 0.44) 52%, rgba(6, 8, 14, 0) 78%);
+  z-index: -1;
+}
+.stage-heading {
+  margin: 0;
+  font: 400 clamp(36px, 4.8vw, 68px)/1.06 var(--serif);
+  letter-spacing: -0.02em;
+  color: #ffffff;
+  text-shadow: 0 6px 32px rgba(0, 0, 0, 0.85), 0 2px 10px rgba(0, 0, 0, 0.65);
+}
+.stage-nfe-bar {
+  margin-top: 18px;
+  display: inline-flex; align-items: center; gap: 4px;
+  padding: 3px; border-radius: 999px;
+  background: rgba(8, 10, 18, 0.74);
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  font: 500 12px/1 var(--mono); letter-spacing: 0.05em;
+}
+.stage-nfe-bar button {
+  padding: 5px 12px; border: 0; border-radius: 999px; background: none; cursor: pointer;
+  font: inherit; letter-spacing: inherit;
+  color: rgba(255, 255, 255, 0.58);
+  transition: background .2s ease, color .2s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+.stage-nfe-bar button:hover { color: #ffffff; }
+.stage-nfe-bar button:focus-visible { outline: 2px solid #ffffff; outline-offset: 2px; }
+.intro-stage-banner.is-live .stage-nfe-bar { pointer-events: auto; }
+.stage-nfe-bar button.on {
+  background: #ffffff; color: #0b1020; font-weight: 600;
+}
+
+/* ---------- Phase 4: Dark overlay + blur behind centered π²-Flow ---------- */
+.intro-veil {
+  position: absolute; inset: 0; z-index: 4;
+  background: radial-gradient(
+    ellipse 72% 62% at 50% 50%,
+    rgba(6, 8, 14, 0.88) 0%,
+    rgba(6, 8, 14, 0.68) 56%,
+    rgba(6, 8, 14, 0.52) 100%
+  );
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* ---------- Center π²-Flow title reveal ---------- */
+.intro-title {
+  position: absolute; inset: 0; z-index: 6;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  padding: 84px 24px 48px; text-align: center;
+  color: #f8fafc;
+  opacity: 0;
+  transform: translateY(18px) scale(0.98);
+  pointer-events: none;
+}
+.intro-title.is-live { pointer-events: auto; }
+.intro-title h1 {
+  margin: 0;
+  font: 500 clamp(50px, 6.4vw, 86px)/1.02 var(--serif);
+  letter-spacing: -0.025em;
+  color: #ffffff;
+  text-shadow: 0 6px 32px rgba(0, 0, 0, 0.6);
+}
+.intro-title .it-sub {
+  margin: 14px 0 0;
+  font: 400 clamp(20px, 2.2vw, 30px)/1.25 var(--serif);
+  color: rgba(248, 250, 252, 0.92);
+  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.5);
+}
+.intro-title .it-authors {
+  margin: 24px 0 0;
+  font: 400 16px/1.5 var(--sans);
+  color: rgba(248, 250, 252, 0.92);
+}
+.intro-title .it-affil {
+  margin: 4px 0 0;
+  font: 400 14px/1.4 var(--sans);
+  color: rgba(226, 232, 240, 0.78);
+}
+.intro-title .it-links {
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;
+  margin-top: 26px;
+}
+.intro-title .it-links > a,
+.intro-title .it-links > span {
+  display: inline-flex; align-items: center; gap: 7px;
+  padding: 10px 18px; border-radius: 999px;
+  font: 500 13px/1 var(--sans); text-decoration: none;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  background: rgba(15, 23, 42, 0.55);
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+  color: #ffffff;
+  transition: background .15s, border-color .15s;
+}
+.intro-title .it-links > a:hover {
+  background: rgba(255, 255, 255, 0.16);
+  border-color: rgba(255, 255, 255, 0.55);
+}
+.intro-title .it-links > .primary {
+  background: #ffffff; color: #0b1020; border-color: #ffffff;
+}
+.intro-title .it-links > .primary:hover { background: #e2e8f0; }
+.intro-title .it-links > .soon { color: rgba(248, 250, 252, 0.68); }
+.intro-title .it-links small { font-size: 11px; opacity: 0.75; }
+.intro-title .it-links svg {
+  width: 15px; height: 15px; fill: none; stroke: currentColor;
+  stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round;
+}
+
+/* Progress dots on right edge inside intro */
+.intro-dots {
+  position: absolute; right: 16px; top: 50%; transform: translateY(-50%); z-index: 7;
+  display: flex; flex-direction: column; gap: 9px;
+}
+.intro-dots i {
+  display: block; width: 6px; height: 6px; border-radius: 999px;
+  background: rgba(15, 27, 51, 0.25);
+  transition: transform .2s, background .2s;
+}
+.intro-stage.is-dark .intro-dots i { background: rgba(255, 255, 255, 0.3); }
+.intro-dots i.on { transform: scale(1.45); background: #0b1020; }
+.intro-stage.is-dark .intro-dots i.on { background: #ffffff; }
+
+@media (max-width: 900px) {
+  .wall-half { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .wall-card:nth-child(n + 8) { display: none; }
+}
+@media (max-width: 640px) {
+  .intro-stage { height: 520vh; }
+  .pill-bar { top: 10px; width: calc(100vw - 20px); height: 44px; padding: 0 6px 0 14px; gap: 8px; }
+  .pill-brand { font-size: 17px; }
+  .pill-actions { gap: 5px; }
+  .pill-btn { padding: 6px 10px; font-size: 12px; }
+  .pill-btn small { display: none; }
+  /* The wall starts below the floating bar, so the bar never sits on the first row of cards. */
+  .intro-wall { padding: 62px 10px 10px; gap: 8px; }
+  .wall-t2i .wall-tag { top: 8px; left: 8px; }
+  .wall-t2v .wall-tag { top: 8px; bottom: auto; left: 8px; }
+  .wall-half { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+  .wall-card:nth-child(n + 6) { display: none; }
+  .wall-card { border-radius: 8px; }
+  .stage-heading { font-size: clamp(26px, 8vw, 34px); }
+  .stage-nfe-bar { margin-top: 12px; }
+  .intro-stage-banner::before { height: 170px; }
+  .intro-msg-h { font-size: clamp(36px, 11vw, 48px); }
+  .intro-title { padding: 72px 20px 32px; }
+  .intro-title h1 { font-size: clamp(44px, 13vw, 56px); }
+  .intro-title .it-sub { font-size: 19px; }
+  .intro-title .it-authors { margin-top: 18px; font-size: 15px; }
+  .intro-title .it-affil { font-size: 13px; }
+  .intro-title .it-links { margin-top: 20px; gap: 8px; }
+  .intro-title .it-links > a, .intro-title .it-links > span { padding: 9px 14px; }
+  .intro-dots { display: none; }
+}
+@media (max-width: 360px) {
+  .pill-brand { font-size: 16px; }
+  .pill-btn { padding: 6px 8px; font-size: 11.5px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .intro-scroll-cue svg { animation: none; }
+}

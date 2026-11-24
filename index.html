@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Remove the robots line below when the page goes public. -->
+<meta name="robots" content="noindex, nofollow">
+<title>π²-Flow: Analyzing and Improving π-Flow</title>
+<link rel="stylesheet" href="css/theme.css?v=20261211b">
+<link rel="stylesheet" href="css/layout.css?v=20261211b">
+<link rel="stylesheet" href="css/figure.css?v=20261211b">
+<link rel="stylesheet" href="css/draw.css?v=20261211b">
+<link rel="stylesheet" href="css/videos.css?v=20261211b">
+<link rel="stylesheet" href="css/results.css?v=20261211b">
+<link rel="stylesheet" href="css/hero-intro.css?v=20261211b">
+<link rel="stylesheet" href="css/gallery.css?v=20261211d">
+<style>.nw { white-space: nowrap; }</style>
+</head>
+<body id="top" class="in-intro">
+
+<!-- Delete this one element before publication. -->
+
+<header class="pill-bar" id="pill-bar" aria-label="Top navigation">
+  <a class="pill-brand" href="#top"><span>\(\pi^2\)-Flow</span></a>
+  <div class="pill-actions">
+    <a class="pill-btn" href="https://arxiv.org/abs/2612.15428" target="_blank" rel="noopener">Paper</a>
+    <span class="pill-btn is-soon">Code <small>soon</small></span>
+    <a class="pill-btn" href="#bibtex">BibTeX</a>
+  </div>
+</header>
+
+<nav class="top" aria-label="Sections">
+  <span class="nav">
+    <a href="#results" aria-current="true">Results</a>
+    <a href="#principle">Principle</a>
+    <a href="#method">Method</a>
+    <a href="#tables">Tables</a>
+    <a href="#ablations">Ablations</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#bibtex">BibTeX</a>
+  </span>
+</nav>
+
+<section class="intro-stage" id="intro" aria-label="Introduction">
+  <div class="intro-pin">
+    <div class="intro-dark-bg" aria-hidden="true"></div>
+
+    <div class="intro-wall" aria-hidden="true">
+      <div class="wall-half wall-t2i">
+        <span class="wall-tag">Text-to-Image &middot; Qwen-Image</span>
+      </div>
+      <div class="wall-half wall-t2v">
+        <span class="wall-tag">Text-to-Video &middot; Wan2.1</span>
+      </div>
+    </div>
+
+    <div class="intro-stage-banner" aria-hidden="true">
+      <p class="stage-heading">Make 4-NFE FlowMap Strong</p>
+      <div class="stage-nfe-bar" role="group" aria-label="Jump to the 4-NFE or 2-NFE wall"><button type="button" class="on" data-nfe="4" aria-pressed="true">4 NFE</button><button type="button" data-nfe="2" aria-pressed="false">2 NFE</button></div>
+    </div>
+
+    <div class="intro-veil" aria-hidden="true"></div>
+
+    <div class="intro-msg">
+      <p class="intro-msg-h">Toward 2-Step<br>FlowMap Distillation</p>
+      <p class="intro-msg-sub">High visual quality and sample diversity for image and video generation.</p>
+    </div>
+
+    <header class="intro-title">
+      <h1>\(\pi^2\)-Flow</h1>
+      <p class="it-sub">Analyzing and Improving <span class="nw">\(\pi\)-Flow</span></p>
+      <p class="it-authors"><span class="nw">Yong-Hyun Park<sup>1,2,*</sup></span>, <span class="nw">Guande He<sup>2</sup></span>, <span class="nw">Jiatao Gu<sup>1</sup></span>, <span class="nw">Xun Huang<sup>2</sup></span></p>
+      <p class="it-affil"><sup>1</sup>University of Pennsylvania&ensp;&middot;&ensp;<sup>2</sup>Roblox</p>
+      <p class="it-affil"><sup>*</sup>This work was done during an internship at Roblox.</p>
+      <div class="it-links">
+        <a href="https://arxiv.org/abs/2612.15428" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6"/></svg>Paper</a>
+        <span class="soon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 6-6 6 6 6M16 6l6 6-6 6"/></svg>Code <small>soon</small></span>
+        <a href="#bibtex"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8h10M7 12h10M7 16h6"/></svg>BibTeX</a>
+        <a class="primary" href="#principle"><span>Explore \(\pi^2\)-Flow &darr;</span></a>
+      </div>
+    </header>
+
+    <div class="intro-scroll-cue" aria-hidden="true">
+      <span>Scroll to discover</span>
+      <svg width="18" height="26" viewBox="0 0 18 26"><path d="M9 1v22m-6-6 6 6 6-6"/></svg>
+    </div>
+
+    <div class="intro-dots" aria-hidden="true">
+      <i class="on"></i><i></i><i></i><i></i>
+    </div>
+  </div>
+</section>
+<main>
+
+<!-- ============ Results: text-to-image (Qwen-Image), small bars per benchmark ============ -->
+<section id="results" class="sec story">
+  <header class="story-head split">
+    <p class="story-eyebrow">Text to image</p>
+    <h2>Qwen-Image</h2>
+    <p class="story-lead"><span class="nw">\(\pi^2\)-Flow</span> ranks first on four of the five quality benchmarks at 4 NFE, on all five at 2 NFE, and on four of five at 1 NFE.</p>
+  </header>
+  <figure class="chart chart-wide" id="chart-t2i">
+    <div class="mini-grid"></div>
+    <div class="legend"></div>
+    <figcaption>Qwen-Image at \(1024\times1024\), four images per prompt. Each panel has its own axis range.</figcaption>
+  </figure>
+</section>
+
+<!-- ============ Results: text-to-video (Wan2.1) ============ -->
+<section id="results-t2v" class="sec story">
+  <header class="story-head split">
+    <p class="story-eyebrow">Text to video</p>
+    <h2>Wan2.1-1.3B</h2>
+    <p class="story-lead">On Wan2.1-1.3B, <span class="nw">\(\pi^2\)-Flow</span> has the highest VBench score at both 4 NFE and 2 NFE.</p>
+  </header>
+  <figure class="chart" id="chart-vbench">
+    <div class="fig-scroll" style="cursor: default">
+      <svg viewBox="0 0 640 310" role="img" aria-label="VBench Total on Wan2.1-1.3B at 4 and 2 NFE: flow-map methods, then DMD-based baselines"></svg>
+    </div>
+    <div class="legend"></div>
+  </figure>
+</section>
+
+<!-- ============ Design principle: Figure 1, drawn in the browser ============ -->
+<section id="principle" class="sec story">
+  <header class="story-head">
+    <h2>Design principle</h2>
+    <p class="story-lead"><span class="nw">\(\pi\)-Flow</span> is on-policy distillation: the student rolls out its own policy and is supervised by the teacher at the state it reaches. The teacher is reliable only near its own trajectories, so every query should land there.</p>
+  </header>
+
+  <figure class="figure" id="fig-principle" aria-label="Design principle"
+          data-labels="The Teacher Is Reliable Only Near Its Own Paths|\(\pi\)-Flow Asks the Teacher Where the Student Lands|Short Jumps Stay Close|Long Jumps Drift Away|Stage 1: Start Short, Then Go Longer|Stage 2: Learn From the 4-NFE Model">
+    <div class="figctl top"><button type="button" class="navbtn prev" aria-label="Previous step" title="Previous step"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M20 12H5M11 6l-6 6 6 6"/></svg></button><div class="chips" role="group" aria-label="Steps"></div><button type="button" class="navbtn next" aria-label="Next step" title="Next step"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6"/></svg></button></div>
+    <div class="legend" aria-hidden="true">
+      <span><i class="l-teacher"></i>teacher trajectory</span>
+      <span><i class="l-id"></i>teacher ID region</span>
+      <span><i class="l-student"></i>student rollout / 4 NFE</span>
+      <span><i class="l-tv"></i>teacher velocity</span>
+      <span><i class="l-stage2"></i>2-NFE student</span>
+    </div>
+    <div class="step-texts">
+      <p data-step="0">The teacher has only learned to denoise along its own paths. Close to those paths, it gives good directions. Far from them, it does not.</p>
+      <p data-step="1">The student takes a jump, and the teacher checks the result at the point where the student lands.</p>
+      <p data-step="2">On a short jump, small mistakes stay small. The student lands near the teacher&rsquo;s path, so the teacher&rsquo;s advice is good.</p>
+      <p data-step="3">On a long jump, mistakes grow with the distance. The student lands far from the teacher&rsquo;s path, where the teacher&rsquo;s advice can be wrong.</p>
+      <p data-step="4">We start training with short jumps and make them longer over time, so the student always lands where the teacher can help.</p>
+      <p data-step="5">To get down to 2 NFE, the student copies the paths of our 4-NFE model instead of asking the teacher at the far places it lands.</p>
+    </div>
+    <p class="scroll-hint" hidden>Swipe sideways to see the whole figure.</p>
+    <div class="fig-scroll" tabindex="0" role="group" aria-label="Design principle figure. Click, or use the left and right arrow keys, to step through.">
+      <svg class="fig-svg" viewBox="0 0 1040 296" role="img" aria-label="Diagram: π-Flow, state-dependent teacher reliability, and π²-Flow"></svg>
+    </div>
+  </figure>
+</section>
+
+<!-- ============ Method: Stage 1 curriculum, Stage 2 trajectory distillation ============ -->
+<section id="method" class="sec story">
+  <header class="story-head">
+    <h2>Method</h2>
+    <p class="story-lead">Stage&nbsp;1 trains a 4-NFE policy with on-policy <span class="nw">\(\pi\)-Flow</span>, opening short jumps first. Stage&nbsp;2 distills its trajectories into a 2-NFE student, whose single jump from noise would be too long to query the teacher safely.</p>
+  </header>
+
+  <div class="fig-row" style="margin-top: var(--sp-4)">
+    <figure class="figure" id="fig-stage1" aria-labelledby="fig-stage1-h">
+      <h3 id="fig-stage1-h">Stage 1 &middot; jump-length curriculum</h3>
+      <div class="controls top">
+        <button type="button" class="pp" aria-label="Play" aria-pressed="false"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false"><path class="i-play" d="M5.5 3.2v9.6L13 8z"/><path class="i-pause" d="M4.5 3.2h2.6v9.6H4.5zM8.9 3.2h2.6v9.6H8.9z"/></svg></button>
+        <input type="range" min="0" max="256" value="256" aria-label="Training iteration">
+        <span class="time">j = 256</span>
+      </div>
+      <div class="fig-scroll" style="cursor: default">
+        <svg class="fig-svg" viewBox="0 0 500 300" role="img" aria-label="Diagram: segment 2 enlarged; small arrows are appended along the teacher's trajectory as query bins open"></svg>
+      </div>
+      <div class="step-readout">
+        <div class="step-item">
+          <div class="step-title"><span class="step-dot" aria-hidden="true"></span>Progressive Jump Curriculum</div>
+          <p class="step-body">Early in training, the student only practices short jumps. Longer jumps are added step by step, while the short ones are kept. This way, even the longest jump ends where the teacher is still reliable.</p>
+        </div>
+      </div>
+    </figure>
+
+    <figure class="figure" id="fig-stage2" aria-labelledby="fig-stage2-h"
+            data-labels="Record the 4-NFE Paths Once|The 2-NFE Student Starts Off the Path|Match the Path Step by Step|The 2-NFE Trajectory Follows the 4-NFE Trajectory">
+      <h3 id="fig-stage2-h">Stage 2 &middot; distill the 4-NFE trajectories</h3>
+      <div class="figctl top"><button type="button" class="navbtn prev" aria-label="Previous step" title="Previous step"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M20 12H5M11 6l-6 6 6 6"/></svg></button><div class="chips" role="group" aria-label="Steps"></div><button type="button" class="navbtn next" aria-label="Next step" title="Next step"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6"/></svg></button></div>
+      <div class="step-texts">
+        <p data-step="0">We freeze the 4-NFE model and save its paths for a fixed set of 64 prompts and noises.</p>
+        <p data-step="1">The 2-NFE student makes two long jumps. At first, they miss the 4-NFE path.</p>
+        <p data-step="2">At every small step along the way, we pull the student&rsquo;s movement toward the 4-NFE model&rsquo;s.</p>
+        <p data-step="3">After training, both jumps land on the 4-NFE path, and the teacher is never asked about a point the student made up.</p>
+      </div>
+      <div class="fig-scroll" tabindex="0" role="group" aria-label="Stage 2 figure. Click, or use the left and right arrow keys, to step through.">
+        <svg class="fig-svg" viewBox="0 0 500 300" role="img" aria-label="Diagram: the 2-NFE student's two jumps converge onto the frozen 4-NFE trajectory"></svg>
+      </div>
+    </figure>
+  </div>
+
+  <details>
+    <summary>Details</summary>
+    <h4>Stage 1</h4>
+    <p><strong>Guided initialization.</strong> The teacher is strongly guided (\(w = 9\)), while the student starts from the unguided base model. Absorbing the guidance alone takes about 256 updates, so we first distill the guided teacher into the student (KD) before Stage&nbsp;1.</p>
+    <p><strong>\(\Delta\sigma\) action weighting.</strong> We supervise the displacement over each grid interval rather than the raw velocity, which scales the residual by the interval width \(\Delta\sigma\). Under the shifted noise schedule, intervals widen toward the clean end of each segment, so the long jumps that the curriculum visits less often get commensurate weight. In the final segment, \(\Delta\sigma\) becomes too large, so there we sample query levels uniformly with unit weights.</p>
+    <p>Removing either KD or the curriculum with \(\Delta\sigma\) weighting costs 0.7 to 1.0 VBench points at 4 NFE (<a href="#ablations">Ablations</a>).</p>
+    <h4>Stage 2</h4>
+    <p><strong>A fixed set of trajectories.</strong> Sampling fresh prompt&ndash;noise pairs at every update makes the Stage&nbsp;2 loss plateau early. Precomputing the expert trajectories for a <strong>fixed set of 64 pairs</strong> and taking full-batch updates on them lets the loss keep falling, and raises 2-NFE VBench from 83.51 to 84.56 on unseen prompts, with a moderate cost in diversity.</p>
+    <figure class="chart" id="chart-loss">
+      <svg viewBox="0 0 640 290" role="img" aria-label="Stage 2 training loss: fresh pairs plateau near 28, the fixed set falls to about 18"></svg>
+      <figcaption>Wan2.1-1.3B, same objective and optimizer. The fixed-set curve is the loss on its 64 training pairs.</figcaption>
+    </figure>
+  </details>
+</section>
+
+<!-- ============ Tables ============ -->
+<section id="tables" class="sec story">
+  <header class="story-head">
+    <h2>Results</h2>
+    <p class="story-lead">Text-to-video on Wan2.1-1.3B and 14B, and text-to-image on Qwen-Image. Within each block, darker blue marks a higher rank.</p>
+  </header>
+  <h3 class="tbl-title">Text-to-video on Wan2.1</h3>
+  <div class="tbl-wrap" tabindex="0" aria-label="Comparison on Wan2.1 at 4 and 2 NFE">
+    <table id="tbl-t2v">
+      <thead>
+        <tr><th rowspan="2">Model</th><th rowspan="2" class="m">Method</th><th rowspan="2" class="l">Type</th><th rowspan="2">NFE</th><th colspan="4" class="grp">VBench ↑</th><th colspan="2" class="grp">V-JEPA 2 ↑</th><th colspan="2" class="grp">VideoMAE V2 ↑</th></tr>
+        <tr><th>Total</th><th>Quality</th><th>Semantic</th><th>Dynamic</th><th>Cos</th><th>L2</th><th>Cos</th><th>L2</th></tr>
+      </thead>
+      <tbody>
+<tr class="group-start teacher"><td class="model">Wan2.1-1.3B</td><td class="m">UniPC (Teacher)</td><td class="l">ODE</td><td>50×2</td><td>81.87</td><td>82.63</td><td>78.84</td><td>66.2</td><td>0.0997</td><td>28.9</td><td>0.0217</td><td>3.41</td></tr>
+<tr class="block-start"><td class="model"></td><td class="m">rCM<sup>*</sup></td><td class="l">DMD</td><td>4</td><td>84.13</td><td>85.00</td><td>80.65</td><td>81.4</td><td>0.0634</td><td>22.7</td><td>0.0126</td><td>2.60</td></tr>
+<tr><td class="model"></td><td class="m">AnyFlow<sup>*</sup></td><td class="l">DMD</td><td>4</td><td>84.89</td><td>85.47</td><td>82.57</td><td>69.0</td><td>0.0537</td><td>21.2</td><td>0.0102</td><td>2.35</td></tr>
+<tr class="fm-start"><td class="model"></td><td class="m">PDD<sup>†</sup></td><td class="l">flow map</td><td>4</td><td>84.08</td><td>85.22</td><td>79.49</td><td>87.8</td><td>0.1068</td><td>29.5</td><td>0.0252</td><td>3.72</td></tr>
+<tr><td class="model"></td><td class="m">SMD<sup>*</sup></td><td class="l">flow map</td><td>4</td><td>84.52</td><td>85.63</td><td>80.06</td><td>75.4</td><td>0.0801</td><td>26.1</td><td>0.0163</td><td>2.95</td></tr>
+<tr class="ours"><td class="model"></td><td class="m">\(\pi^2\)-Flow <span class="k">(ours)</span></td><td class="l">flow map</td><td>4</td><td>85.22</td><td>86.74</td><td>79.17</td><td>85.8</td><td>0.0772</td><td>25.3</td><td>0.0134</td><td>2.72</td></tr>
+<tr class="block-start"><td class="model"></td><td class="m">rCM<sup>*</sup></td><td class="l">DMD</td><td>2</td><td>84.10</td><td>84.85</td><td>81.13</td><td>77.2</td><td>0.0626</td><td>22.7</td><td>0.0125</td><td>2.58</td></tr>
+<tr><td class="model"></td><td class="m">AnyFlow<sup>*</sup></td><td class="l">DMD</td><td>2</td><td>83.98</td><td>84.40</td><td>82.30</td><td>61.0</td><td>0.0522</td><td>21.1</td><td>0.0096</td><td>2.29</td></tr>
+<tr class="fm-start"><td class="model"></td><td class="m">PDD<sup>†</sup></td><td class="l">flow map</td><td>2</td><td>83.54</td><td>84.80</td><td>78.52</td><td>85.0</td><td>0.1068</td><td>29.6</td><td>0.0258</td><td>3.76</td></tr>
+<tr class="ours"><td class="model"></td><td class="m">\(\pi^2\)-Flow <span class="k">(ours)</span></td><td class="l">flow map</td><td>2</td><td>84.56</td><td>86.02</td><td>78.72</td><td>84.0</td><td>0.0639</td><td>23.0</td><td>0.0104</td><td>2.41</td></tr>
+<tr class="group-start teacher"><td class="model">Wan2.1-14B</td><td class="m">UniPC (Teacher)</td><td class="l">ODE</td><td>50×2</td><td>82.79</td><td>83.26</td><td>80.88</td><td>57.4</td><td>0.1023</td><td>29.4</td><td>0.0242</td><td>3.58</td></tr>
+<tr class="block-start"><td class="model"></td><td class="m">rCM<sup>*</sup></td><td class="l">DMD</td><td>4</td><td>84.87</td><td>85.34</td><td>83.02</td><td>62.8</td><td>0.0544</td><td>21.0</td><td>0.0122</td><td>2.48</td></tr>
+<tr><td class="model"></td><td class="m">AnyFlow<sup>*</sup></td><td class="l">DMD</td><td>4</td><td>85.30</td><td>85.89</td><td>82.97</td><td>71.6</td><td>0.0609</td><td>22.4</td><td>0.0134</td><td>2.63</td></tr>
+<tr class="fm-start"><td class="model"></td><td class="m">PDD<sup>†</sup></td><td class="l">flow map</td><td>4</td><td>84.32</td><td>84.64</td><td>83.04</td><td>58.4</td><td>0.0957</td><td>28.2</td><td>0.0230</td><td>3.48</td></tr>
+<tr><td class="model"></td><td class="m">SMD<sup>*</sup></td><td class="l">flow map</td><td>4</td><td>84.64</td><td>85.40</td><td>81.57</td><td>77.4</td><td>0.0593</td><td>21.8</td><td>0.0155</td><td>2.90</td></tr>
+<tr class="ours"><td class="model"></td><td class="m">\(\pi^2\)-Flow <span class="k">(ours)</span></td><td class="l">flow map</td><td>4</td><td>84.84</td><td>86.25</td><td>79.19</td><td>84.4</td><td>0.0708</td><td>24.2</td><td>0.0143</td><td>2.78</td></tr>
+<tr class="block-start"><td class="model"></td><td class="m">rCM<sup>*</sup></td><td class="l">DMD</td><td>2</td><td>84.67</td><td>85.13</td><td>82.85</td><td>56.6</td><td>0.0540</td><td>21.0</td><td>0.0124</td><td>2.51</td></tr>
+<tr><td class="model"></td><td class="m">AnyFlow<sup>*</sup></td><td class="l">DMD</td><td>2</td><td>85.01</td><td>85.50</td><td>83.03</td><td>64.2</td><td>0.0590</td><td>22.2</td><td>0.0123</td><td>2.54</td></tr>
+<tr class="fm-start"><td class="model"></td><td class="m">PDD<sup>†</sup></td><td class="l">flow map</td><td>2</td><td>83.59</td><td>84.00</td><td>81.95</td><td>53.2</td><td>0.0926</td><td>27.8</td><td>0.0221</td><td>3.40</td></tr>
+<tr class="ours"><td class="model"></td><td class="m">\(\pi^2\)-Flow <span class="k">(ours)</span></td><td class="l">flow map</td><td>2</td><td>84.39</td><td>85.54</td><td>79.76</td><td>83.0</td><td>0.0613</td><td>22.5</td><td>0.0112</td><td>2.47</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="tbl-note">*Our evaluation of the official checkpoint. †Our reproduction with the official recipe, best checkpoint. VBench scores and dynamic degree are five-seed means. The V-JEPA 2 and VideoMAE V2 columns measure diversity as the mean pairwise feature distance among five videos per prompt (higher is more diverse). Within each block, darker means a higher rank among the distilled models; the teacher is not ranked. A dashed line separates the DMD-based methods from the flow-map methods.</p>
+
+  <h3 class="tbl-title">Text-to-image on Qwen-Image</h3>
+  <div class="tbl-wrap narrow" tabindex="0" aria-label="Comparison on Qwen-Image at 4, 2, and 1 NFE">
+    <table id="tbl-t2i">
+      <thead>
+        <tr><th class="m">Method</th><th class="l">Type</th><th>NFE</th><th>OneIG ↑</th><th>DPG ↑</th><th>GenEval ↑</th><th>HPS ↑</th><th>Pick ↑</th><th>Diversity ↑</th></tr>
+      </thead>
+      <tbody>
+<tr class="block-start"><td class="m">DMD2<sup>*</sup></td><td class="l">DMD</td><td>4</td><td>0.503</td><td>88.07</td><td>0.864</td><td>32.05</td><td>22.91</td><td>0.120</td></tr>
+<tr><td class="m">TwinFlow<sup>*</sup></td><td class="l">DMD</td><td>4</td><td>0.487</td><td>86.39</td><td>0.814</td><td>30.22</td><td>22.24</td><td>0.151</td></tr>
+<tr class="fm-start"><td class="m">\(\pi\)-Flow<sup>*</sup></td><td class="l">flow map</td><td>4</td><td>0.513</td><td>88.04</td><td>0.863</td><td>30.72</td><td>22.63</td><td>0.185</td></tr>
+<tr><td class="m">SMD<sup>*</sup></td><td class="l">flow map</td><td>4</td><td>0.520</td><td>88.52</td><td>0.869</td><td>31.42</td><td>22.81</td><td>0.136</td></tr>
+<tr><td class="m">PDD<sup>†</sup></td><td class="l">flow map</td><td>4</td><td>0.495</td><td>88.10</td><td>0.862</td><td>31.32</td><td>22.73</td><td>0.168</td></tr>
+<tr class="ours"><td class="m">\(\pi^2\)-Flow <span class="k">(ours)</span></td><td class="l">flow map</td><td>4</td><td>0.527</td><td>88.69</td><td>0.862</td><td>32.46</td><td>22.94</td><td>0.135</td></tr>
+<tr class="block-start"><td class="m">TwinFlow<sup>*</sup></td><td class="l">DMD</td><td>2</td><td>0.476</td><td>86.93</td><td>0.822</td><td>30.30</td><td>22.34</td><td>0.132</td></tr>
+<tr class="fm-start"><td class="m">PDD<sup>†</sup></td><td class="l">flow map</td><td>2</td><td>0.471</td><td>87.58</td><td>0.861</td><td>29.74</td><td>22.44</td><td>0.168</td></tr>
+<tr><td class="m">SMD<sup>†</sup></td><td class="l">flow map</td><td>2</td><td>0.492</td><td>87.68</td><td>0.854</td><td>30.63</td><td>22.66</td><td>0.126</td></tr>
+<tr class="ours"><td class="m">\(\pi^2\)-Flow <span class="k">(ours)</span></td><td class="l">flow map</td><td>2</td><td>0.504</td><td>88.64</td><td>0.867</td><td>31.74</td><td>22.90</td><td>0.141</td></tr>
+<tr class="block-start"><td class="m">TwinFlow<sup>*</sup></td><td class="l">DMD</td><td>1</td><td>0.465</td><td>86.76</td><td>0.830</td><td>29.45</td><td>22.24</td><td>0.122</td></tr>
+<tr class="fm-start"><td class="m">SMD<sup>†</sup></td><td class="l">flow map</td><td>1</td><td>0.423</td><td>87.46</td><td>0.832</td><td>29.61</td><td>22.32</td><td>0.139</td></tr>
+<tr class="ours"><td class="m">\(\pi^2\)-Flow <span class="k">(ours)</span></td><td class="l">flow map</td><td>1</td><td>0.407</td><td>87.57</td><td>0.868</td><td>29.83</td><td>22.44</td><td>0.146</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="tbl-note">Qwen-Image at \(1024\times1024\) with four images per prompt: OneIG-Bench (overall and DreamSim diversity), DPG-Bench, GenEval, HPSv2.1 (HPS), and PickScore (Pick). *Our evaluation of the official checkpoint. †Our reproduction with the official recipe, best checkpoint. Within each NFE block, darker blue marks a higher rank; a dashed line separates DMD-based methods from flow-map methods.</p>
+</section>
+
+<!-- ============ Ablations ============ -->
+<section id="ablations" class="sec story">
+  <header class="story-head">
+    <h2>Ablations</h2>
+    <p class="story-lead">All on Wan2.1-1.3B with VBench Total averaged over five seeds. Stage&nbsp;1 variants are evaluated at 4 NFE and Stage&nbsp;2 variants at 2 NFE.</p>
+  </header>
+  <div class="tbl-pair">
+    <div>
+      <h3>Stage 1 (4 NFE)</h3>
+      <div class="tbl-wrap"><table>
+        <thead><tr><th>Variant</th><th>VBench ↑</th></tr></thead>
+        <tbody>
+          <tr class="ours"><td class="m">Ours (Stage 1)</td><td>85.22</td></tr>
+          <tr><td class="m">&minus; KD</td><td>84.23</td></tr>
+          <tr><td class="m">&minus; curriculum and \(\Delta\sigma\)</td><td>84.51</td></tr>
+          <tr><td class="m">&minus; both (\(\pi\)-Flow, uniform queries)</td><td>83.00</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+    <div>
+      <h3>Stage 2 (2 NFE)</h3>
+      <div class="tbl-wrap"><table>
+        <thead><tr><th>2-NFE training</th><th>VBench ↑</th></tr></thead>
+        <tbody>
+          <tr class="ours"><td class="m">Stage 2, fixed set (ours)</td><td>84.56</td></tr>
+          <tr><td class="m">Stage 2, fresh pairs</td><td>83.51</td></tr>
+          <tr><td class="m">Direct \(\pi\)-Flow from \(\pi^{\text{4NFE}}\)</td><td>83.17</td></tr>
+          <tr><td class="m">Direct \(\pi\)-Flow, Stage 1 recipe</td><td>82.40</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Gallery: ours only, one NFE per prompt (data: media/gallery.js) ============ -->
+<section id="gallery" class="sec story">
+  <header class="story-head">
+    <h2>Gallery</h2>
+    <p class="story-lead">Samples from <span class="nw">\(\pi^2\)-Flow</span> alone. Each prompt appears at one NFE only.</p>
+  </header>
+  <div class="gal" data-kind="t2i" data-nfe="n4">
+    <div class="gal-head"><h3 class="gal-title"><small>Text to image</small>Qwen-Image</h3><div class="chips" role="tablist" aria-label="Number of function evaluations"><button type="button" class="chip" role="tab" data-nfe="n4">4 NFE</button><button type="button" class="chip" role="tab" data-nfe="n2">2 NFE</button><button type="button" class="chip" role="tab" data-nfe="n1">1 NFE</button></div></div>
+    <div class="gal-track" tabindex="0" aria-label="Qwen-Image samples"></div>
+    <div class="gal-pager"><button type="button" data-dir="-1" aria-label="Previous"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M9 2 4 7l5 5"/></svg></button><span aria-live="polite">1 / 24</span><button type="button" data-dir="1" aria-label="Next"><svg width="14" height="14" viewBox="0 0 14 14"><path d="m5 2 5 5-5 5"/></svg></button></div>
+  </div>
+  <div class="gal" data-kind="t2v" data-nfe="n4">
+    <div class="gal-head"><h3 class="gal-title"><small>Text to video</small>Wan2.1-1.3B</h3><div class="chips" role="tablist" aria-label="Number of function evaluations"><button type="button" class="chip" role="tab" data-nfe="n4">4 NFE</button><button type="button" class="chip" role="tab" data-nfe="n2">2 NFE</button></div></div>
+    <div class="gal-track" tabindex="0" aria-label="Wan2.1-1.3B samples"></div>
+    <div class="gal-pager"><button type="button" data-dir="-1" aria-label="Previous"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M9 2 4 7l5 5"/></svg></button><span aria-live="polite">1 / 24</span><button type="button" data-dir="1" aria-label="Next"><svg width="14" height="14" viewBox="0 0 14 14"><path d="m5 2 5 5-5 5"/></svg></button></div>
+  </div>
+</section>
+
+<!-- ============ BibTeX ============ -->
+<section id="bibtex" class="sec story">
+  <header class="story-head"><h2>BibTeX</h2></header>
+  <div class="bib"><pre>@article{park2026pi,
+  title={$\pi^2$-Flow: Analyzing and Improving $\pi$-Flow},
+  author={Park, Yong-Hyun and He, Guande and Gu, Jiatao and Huang, Xun},
+  journal={arXiv preprint arXiv:2612.15428},
+  year={2026}
+}</pre></div>
+</section>
+
+</main>
+
+<footer><span><span class="nw">\(\pi^2\)-Flow</span>: Analyzing and Improving <span class="nw">\(\pi\)-Flow</span></span><a href="#top">Back to top ↑</a></footer>
+
+<script>window.MathJax = { tex: { inlineMath: [['\\(', '\\)']] }, svg: { fontCache: 'none' }, options: { enableMenu: false } };</script>
+<script src="vendor/mathjax/tex-svg.js"></script>
+<script src="js/core.js?v=20261211b"></script>
+<script src="media/manifest.js"></script>
+<script src="js/data.js?v=20261211b"></script>
+<script src="js/draw.js?v=20261211b"></script>
+<script src="js/stepfig.js?v=20261211b"></script>
+<script src="js/videos.js?v=20261211b"></script>
+<script src="js/data-principle.js?v=20261211b"></script>
+<script src="js/fig-principle.js?v=20261211b"></script>
+<script src="js/fig-method.js?v=20261211b"></script>
+<script src="js/charts.js?v=20261211b"></script>
+<script src="js/hero-intro.js?v=20261211b"></script>
+<script src="media/gallery.js?v=20261211e"></script>
+<script src="js/gallery.js?v=20261211e"></script>
+<script src="js/page.js?v=20261211b"></script>
+</body>
+</html>
