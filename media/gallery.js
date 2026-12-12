@@ -7,92 +7,92 @@ window.GALLERY = {
     "prompt": "Produce a poster that reads \"Sweet Forest: A Magical Adventure\", set against a candy forest where a bunny holding magic candy roams beneath lollipop trees."
    },
    {
-    "src": "assets/gallery/t2i_n4_oneig_text_075_s0.jpg",
-    "prompt": "On Earth's desolate ruins, a worn-out robot cradles a child holding a small flower, while a massive mechanical mothership hovers above. The poster displays \"Mechanical Age\", telling of a fragile hope born from the bond between machine and human in a world ruled by cold steel."
-   },
-   {
-    "src": "assets/gallery/t2i_n4_oneig_text_101_s0.jpg",
-    "prompt": "With a clear box hovering above showing \"System Update: Now supports gardening mode!\", generate pixel art of a cheerful robot watering pixelated flowers in a futuristic garden."
-   },
-   {
-    "src": "assets/gallery/t2i_n4_oneig_text_099_s0.jpg",
-    "prompt": "The whiteboard is mounted on a brick wall, surrounded by art supplies, sketches, and a large window letting in natural light. Imagine a whiteboard in a studio displaying \"Creativity Starts Here\" in flowing cursive, combined with geometric shapes and light bulb sketches."
-   },
-   {
-    "src": "assets/gallery/t2i_n4_oneig_text_093_s0.jpg",
-    "prompt": "Craft a chalkboard sign that reads with design elements, showing \"Welcome to Emma & Jack's Wedding\" with elegant cursive fonts, banners, and floral hand-drawn elements. The vintage blackboard rests at the garden entrance, surrounded by flowers and wooden décor."
-   },
-   {
-    "src": "assets/gallery/t2i_n4_oneig_text_139_s0.jpg",
-    "prompt": "A hand-painted sign above the counter reads \"CHAPTER ONE BOOKS.\" Sunlight filters through stained glass windows, casting colorful patterns on the hardwood floor. A small chalkboard announces \"AUTHOR READING - 6PM TONIGHT.\""
-   },
-   {
-    "src": "assets/gallery/t2i_n4_oneig_text_102_s0.jpg",
-    "prompt": "Design pixel art of a pirate ship sailing across pixel waves under a starry sky, featuring a framed text box near the mast containing the words \"Quest Complete: Found more rum than treasure.\""
-   },
-   {
-    "src": "assets/gallery/t2i_n4_oneig_text_083_s0.jpg",
-    "prompt": "Show a racing car blazing along a neon-lit track, sparks flying as speed takes over. The poster bursts with energy, featuring \"Velocity Grand Prix 2024\" in bold, dynamic typography. A tagline near the bottom exclaims \"Feel the speed. Live the thrill. Witness history in motion.\" Race day info completes the design: \"June 22 — Thunder Circuit — Visit www.velocitygp.com for tickets.\""
-   },
-   {
-    "src": "assets/gallery/t2i_n4_oneig_text_104_s0.jpg",
-    "prompt": "Create pixel art of a sleepy wizard dozing off beside an open spellbook, surrounded by magical sparks, while a framed box floats above showing \"Mana depleted. Nap initiated.\""
-   },
-   {
-    "src": "assets/gallery/t2i_n4_oneig_text_186_s0.jpg",
-    "prompt": "How about creating street art featuring \"Feel the Urban Vibes, Live the City Beat\" in vibrant colors and dripping paint effects, set against a subway train covered in layered tags?"
-   },
-   {
-    "src": "assets/gallery/t2i_n4_oneig_text_067_s3.jpg",
-    "prompt": "Show two soccer players leaping for a header in a packed stadium under bright floodlights. The poster features the title \"Championship Clash 2022\" in large, dynamic font. A tagline beneath shouts \"Where legends are made, and glory awaits.\" Additional text announces \"City Hawks vs River Giants — The ultimate showdown.\" At the bottom, match details appear: \"August 10th, 7 PM — National Stadium. Tickets available online.\""
-   },
-   {
-    "src": "assets/gallery/t2i_n4_oneig_text_053_s0.jpg",
-    "prompt": "A red umbrella connects two hearts on a rainy street. Center text: \"Rainy Encounter: Love Blossoms in a Chance Meeting\"."
-   },
-   {
     "src": "assets/gallery/t2i_n4_hps_concept-art_00614_s0.jpg",
     "prompt": "A vivid and intricate depiction of a terrifying god-like creature with rich, bold colors and influences from various artists."
+   },
+   {
+    "src": "assets/gallery/t2i_n4_oneig_text_075_s0.jpg",
+    "prompt": "On Earth's desolate ruins, a worn-out robot cradles a child holding a small flower, while a massive mechanical mothership hovers above. The poster displays \"Mechanical Age\", telling of a fragile hope born from the bond between machine and human in a world ruled by cold steel."
    },
    {
     "src": "assets/gallery/t2i_n4_oneig_object_164_s0.jpg",
     "prompt": "A malevolent meadow dragon, featuring massive wings, iridescent scales, brass horns, and luminous highlights. The scene is ultra-detailed and hyperrealistic, showcasing rich, vibrant colors."
    },
    {
+    "src": "assets/gallery/t2i_n4_oneig_text_101_s0.jpg",
+    "prompt": "With a clear box hovering above showing \"System Update: Now supports gardening mode!\", generate pixel art of a cheerful robot watering pixelated flowers in a futuristic garden."
+   },
+   {
     "src": "assets/gallery/t2i_n4_hps_paintings_00475_s0.jpg",
     "prompt": "A fractal cyborg with biomechanical parts emitting smoke from its face, depicted by Alan Bean."
    },
    {
-    "src": "assets/gallery/t2i_n4_hps_paintings_00004_s0.jpg",
-    "prompt": "A painting of a Persian cat dressed as a Renaissance king, standing on a skyscraper overlooking a city."
+    "src": "assets/gallery/t2i_n4_oneig_text_099_s0.jpg",
+    "prompt": "The whiteboard is mounted on a brick wall, surrounded by art supplies, sketches, and a large window letting in natural light. Imagine a whiteboard in a studio displaying \"Creativity Starts Here\" in flowing cursive, combined with geometric shapes and light bulb sketches."
    },
    {
     "src": "assets/gallery/t2i_n4_hps_concept-art_00750_s0.jpg",
     "prompt": "A Louis Vuitton bag designed for catgirls with a symmetrical and detailed design showcased through professional lighting."
    },
    {
+    "src": "assets/gallery/t2i_n4_oneig_text_093_s0.jpg",
+    "prompt": "Craft a chalkboard sign that reads with design elements, showing \"Welcome to Emma & Jack's Wedding\" with elegant cursive fonts, banners, and floral hand-drawn elements. The vintage blackboard rests at the garden entrance, surrounded by flowers and wooden décor."
+   },
+   {
+    "src": "assets/gallery/t2i_n4_hps_paintings_00004_s0.jpg",
+    "prompt": "A painting of a Persian cat dressed as a Renaissance king, standing on a skyscraper overlooking a city."
+   },
+   {
+    "src": "assets/gallery/t2i_n4_oneig_text_139_s0.jpg",
+    "prompt": "A hand-painted sign above the counter reads \"CHAPTER ONE BOOKS.\" Sunlight filters through stained glass windows, casting colorful patterns on the hardwood floor. A small chalkboard announces \"AUTHOR READING - 6PM TONIGHT.\""
+   },
+   {
     "src": "assets/gallery/t2i_n4_hps_concept-art_00504_s0.jpg",
     "prompt": "A rainbow-colored monster made of gems and crystals."
+   },
+   {
+    "src": "assets/gallery/t2i_n4_oneig_text_102_s0.jpg",
+    "prompt": "Design pixel art of a pirate ship sailing across pixel waves under a starry sky, featuring a framed text box near the mast containing the words \"Quest Complete: Found more rum than treasure.\""
    },
    {
     "src": "assets/gallery/t2i_n4_hps_concept-art_00132_s0.jpg",
     "prompt": "A waist up portrait of an old man smiling with red balloons surrounded by gothic concept art by artists Artgerm and Wlop on ArtStation."
    },
    {
+    "src": "assets/gallery/t2i_n4_oneig_text_083_s0.jpg",
+    "prompt": "Show a racing car blazing along a neon-lit track, sparks flying as speed takes over. The poster bursts with energy, featuring \"Velocity Grand Prix 2024\" in bold, dynamic typography. A tagline near the bottom exclaims \"Feel the speed. Live the thrill. Witness history in motion.\" Race day info completes the design: \"June 22 — Thunder Circuit — Visit www.velocitygp.com for tickets.\""
+   },
+   {
     "src": "assets/gallery/t2i_n4_hps_concept-art_00418_s0.jpg",
     "prompt": "A digital art portrait of a cat wearing a spacesuit with a surreal background, by Krenz Cushart."
+   },
+   {
+    "src": "assets/gallery/t2i_n4_oneig_text_104_s0.jpg",
+    "prompt": "Create pixel art of a sleepy wizard dozing off beside an open spellbook, surrounded by magical sparks, while a framed box floats above showing \"Mana depleted. Nap initiated.\""
    },
    {
     "src": "assets/gallery/t2i_n4_hps_concept-art_00431_s0.jpg",
     "prompt": "Photo of mushrooms growing on an exotic planet in a galaxy far away."
    },
    {
+    "src": "assets/gallery/t2i_n4_oneig_text_186_s0.jpg",
+    "prompt": "How about creating street art featuring \"Feel the Urban Vibes, Live the City Beat\" in vibrant colors and dripping paint effects, set against a subway train covered in layered tags?"
+   },
+   {
     "src": "assets/gallery/t2i_n4_hps_concept-art_00696_s0.jpg",
     "prompt": "An angel watches over a child in a detailed digital art piece found on DeviantArt and ArtStation."
    },
    {
+    "src": "assets/gallery/t2i_n4_oneig_text_067_s3.jpg",
+    "prompt": "Show two soccer players leaping for a header in a packed stadium under bright floodlights. The poster features the title \"Championship Clash 2022\" in large, dynamic font. A tagline beneath shouts \"Where legends are made, and glory awaits.\" Additional text announces \"City Hawks vs River Giants — The ultimate showdown.\" At the bottom, match details appear: \"August 10th, 7 PM — National Stadium. Tickets available online.\""
+   },
+   {
     "src": "assets/gallery/t2i_n4_hps_concept-art_00691_s0.jpg",
     "prompt": "Batman wearing metal gear armor holding gun with a cinematic, dramatic background."
+   },
+   {
+    "src": "assets/gallery/t2i_n4_oneig_text_053_s0.jpg",
+    "prompt": "A red umbrella connects two hearts on a rainy street. Center text: \"Rainy Encounter: Love Blossoms in a Chance Meeting\"."
    },
    {
     "src": "assets/gallery/t2i_n4_hps_concept-art_00708_s0.jpg",
@@ -105,92 +105,92 @@ window.GALLERY = {
     "prompt": "The poster displays \"Voice of Justice: The Legend of a Female Lawyer\" near the top. In a courtroom, a female lawyer in a black robe stands at the defendant's bench, delivering a passionate defense. The audience listens intently, their eyes fixed on her as she speaks with determination."
    },
    {
-    "src": "assets/gallery/t2i_n2_oneig_text_090_s2.jpg",
-    "prompt": "Near the entrance of a cozy cafe, framed by rustic wood and faint chalk marks, create a chalkboard design featuring the phrase \"Today's Special: Homemade Pumpkin Soup\" in bold script with decorative swirls and a hand-drawn soup bowl."
-   },
-   {
-    "src": "assets/gallery/t2i_n2_oneig_text_109_s0.jpg",
-    "prompt": "Above the counter of a bakery storefront where a smiling baker presents fresh bread, place a decorative label containing the words \"Best in town!\"."
-   },
-   {
-    "src": "assets/gallery/t2i_n2_oneig_text_112_s1.jpg",
-    "prompt": "Framed by a black border with \"emily rogers\" written in lowercase white letters at the bottom, a surfer in a red wetsuit rides a towering emerald wave. The ocean churns with white foam as the stormy, grey sky looms overhead, creating a dramatic and intense atmosphere."
-   },
-   {
-    "src": "assets/gallery/t2i_n2_oneig_text_171_s0.jpg",
-    "prompt": "Create a rustic logo for an organic farm, using earthy tones and a barn silhouette. Include the text \"Willow Creek Farm\", a tagline \"Fresh from Nature\", and \"Est. 1998\"."
-   },
-   {
-    "src": "assets/gallery/t2i_n2_oneig_text_174_s2.jpg",
-    "prompt": "For an educational platform, design a clean logo with a book icon and soft blue palette. Include \"LearnSphere\", the tagline \"Knowledge Made Easy\", and a small \"Est. 2021\"."
-   },
-   {
     "src": "assets/gallery/t2i_n2_hps_anime_00705_s0.jpg",
     "prompt": "A cat inside a rocket on a planet with cactuses."
-   },
-   {
-    "src": "assets/gallery/t2i_n2_hps_anime_00133_s0.jpg",
-    "prompt": "A beaver in attire stands near books in a library."
-   },
-   {
-    "src": "assets/gallery/t2i_n2_hps_anime_00365_s0.jpg",
-    "prompt": "A portrait of a silver and white brindle persian cat dressed as a renaissance queen, standing atop a skyscraper overlooking a city."
    },
    {
     "src": "assets/gallery/t2i_n2_hps_concept-art_00339_s0.jpg",
     "prompt": "An orange cat wearing magical ornate armor with a backdrop of Art Nouveau-inspired design."
    },
    {
-    "src": "assets/gallery/t2i_n2_hps_concept-art_00517_s0.jpg",
-    "prompt": "A sand monster amidst a tornado in the desert."
-   },
-   {
-    "src": "assets/gallery/t2i_n2_hps_anime_00371_s0.jpg",
-    "prompt": "A cute humanoid cat soldier wears a yellow raincoat, carries a rifle, and ventures through a dense forest, looking back over their shoulder."
-   },
-   {
-    "src": "assets/gallery/t2i_n2_hps_concept-art_00195_s0.jpg",
-    "prompt": "Close-up portrait of a goblin emperor with a bone headdress, depicted in vibrant colors with intricate details."
-   },
-   {
-    "src": "assets/gallery/t2i_n2_hps_concept-art_00173_s0.jpg",
-    "prompt": "A digital illustration of Harry Potter watering a cannabis field in Hogwarts."
-   },
-   {
-    "src": "assets/gallery/t2i_n2_oneig_text_168_s0.jpg",
-    "prompt": "Showcase an elegant monogram logo for a luxury fashion brand, combining the initials \"CL\" in serif font, with the full name \"Clara Luxe\" beneath and a small text \"Paris\"."
-   },
-   {
-    "src": "assets/gallery/t2i_n2_oneig_text_095_s0.jpg",
-    "prompt": "Draw \"Freshly Baked Bread Daily\" in mixed typography, combining bold serif letters and soft curves, with sketches of wheat and loaves. The chalkboard leans against a brick wall outside a bustling bakery on a sunny street corner."
-   },
-   {
-    "src": "assets/gallery/t2i_n2_oneig_text_054_s0.jpg",
-    "prompt": "An agent leaps between rooftops amid explosions. Bold letters announce: \"Urban Shadow: Agent in Action\"."
-   },
-   {
-    "src": "assets/gallery/t2i_n2_hps_concept-art_00559_s0.jpg",
-    "prompt": "A space man sat on a beach chair on the moon, pixel art."
-   },
-   {
-    "src": "assets/gallery/t2i_n2_hps_anime_00106_s0.jpg",
-    "prompt": "Cat wearing cowboy hat rides on corgi during sunset in the Wild West."
-   },
-   {
-    "src": "assets/gallery/t2i_n2_hps_anime_00498_s0.jpg",
-    "prompt": "Portrait of a cat astronaut with Japanese samurai helmets."
+    "src": "assets/gallery/t2i_n2_oneig_text_090_s2.jpg",
+    "prompt": "Near the entrance of a cozy cafe, framed by rustic wood and faint chalk marks, create a chalkboard design featuring the phrase \"Today's Special: Homemade Pumpkin Soup\" in bold script with decorative swirls and a hand-drawn soup bowl."
    },
    {
     "src": "assets/gallery/t2i_n2_oneig_anime_061_s0.jpg",
     "prompt": "The entire scene is depicted in LEGO-inspired style: a young man with glasses sits comfortably in a cozy indoor setting. He holds a fluffy gray cat in his arms, surrounded by an array of colorful flowers and a variety of playful toys scattered around his feet."
    },
    {
+    "src": "assets/gallery/t2i_n2_oneig_text_109_s0.jpg",
+    "prompt": "Above the counter of a bakery storefront where a smiling baker presents fresh bread, place a decorative label containing the words \"Best in town!\"."
+   },
+   {
     "src": "assets/gallery/t2i_n2_oneig_object_043_s0.jpg",
     "prompt": "A creature with blue-green skin and darker patches moves gracefully. It has red eyes and sharp claws on each of its legs. Upon its back lies a bulb that hides slender vines, originating from a seed planted at birth. Designed with focused detail and vibrant colors, the image achieves high quality and resolution."
    },
    {
+    "src": "assets/gallery/t2i_n2_hps_anime_00133_s0.jpg",
+    "prompt": "A beaver in attire stands near books in a library."
+   },
+   {
+    "src": "assets/gallery/t2i_n2_oneig_text_112_s1.jpg",
+    "prompt": "Framed by a black border with \"emily rogers\" written in lowercase white letters at the bottom, a surfer in a red wetsuit rides a towering emerald wave. The ocean churns with white foam as the stormy, grey sky looms overhead, creating a dramatic and intense atmosphere."
+   },
+   {
+    "src": "assets/gallery/t2i_n2_hps_concept-art_00517_s0.jpg",
+    "prompt": "A sand monster amidst a tornado in the desert."
+   },
+   {
     "src": "assets/gallery/t2i_n2_oneig_object_083_s0.jpg",
     "prompt": "Over-ear headphones, simple elegant design, open ear cups with air intake, sound divergent cones, blueprints, black ink, sunglasses, leather bag, craftsmanship, high-quality photograph."
+   },
+   {
+    "src": "assets/gallery/t2i_n2_oneig_text_171_s0.jpg",
+    "prompt": "Create a rustic logo for an organic farm, using earthy tones and a barn silhouette. Include the text \"Willow Creek Farm\", a tagline \"Fresh from Nature\", and \"Est. 1998\"."
+   },
+   {
+    "src": "assets/gallery/t2i_n2_hps_anime_00365_s0.jpg",
+    "prompt": "A portrait of a silver and white brindle persian cat dressed as a renaissance queen, standing atop a skyscraper overlooking a city."
+   },
+   {
+    "src": "assets/gallery/t2i_n2_oneig_text_174_s2.jpg",
+    "prompt": "For an educational platform, design a clean logo with a book icon and soft blue palette. Include \"LearnSphere\", the tagline \"Knowledge Made Easy\", and a small \"Est. 2021\"."
+   },
+   {
+    "src": "assets/gallery/t2i_n2_hps_concept-art_00195_s0.jpg",
+    "prompt": "Close-up portrait of a goblin emperor with a bone headdress, depicted in vibrant colors with intricate details."
+   },
+   {
+    "src": "assets/gallery/t2i_n2_hps_anime_00371_s0.jpg",
+    "prompt": "A cute humanoid cat soldier wears a yellow raincoat, carries a rifle, and ventures through a dense forest, looking back over their shoulder."
+   },
+   {
+    "src": "assets/gallery/t2i_n2_oneig_text_168_s0.jpg",
+    "prompt": "Showcase an elegant monogram logo for a luxury fashion brand, combining the initials \"CL\" in serif font, with the full name \"Clara Luxe\" beneath and a small text \"Paris\"."
+   },
+   {
+    "src": "assets/gallery/t2i_n2_hps_concept-art_00173_s0.jpg",
+    "prompt": "A digital illustration of Harry Potter watering a cannabis field in Hogwarts."
+   },
+   {
+    "src": "assets/gallery/t2i_n2_hps_anime_00106_s0.jpg",
+    "prompt": "Cat wearing cowboy hat rides on corgi during sunset in the Wild West."
+   },
+   {
+    "src": "assets/gallery/t2i_n2_oneig_text_095_s0.jpg",
+    "prompt": "Draw \"Freshly Baked Bread Daily\" in mixed typography, combining bold serif letters and soft curves, with sketches of wheat and loaves. The chalkboard leans against a brick wall outside a bustling bakery on a sunny street corner."
+   },
+   {
+    "src": "assets/gallery/t2i_n2_hps_concept-art_00559_s0.jpg",
+    "prompt": "A space man sat on a beach chair on the moon, pixel art."
+   },
+   {
+    "src": "assets/gallery/t2i_n2_oneig_text_054_s0.jpg",
+    "prompt": "An agent leaps between rooftops amid explosions. Bold letters announce: \"Urban Shadow: Agent in Action\"."
+   },
+   {
+    "src": "assets/gallery/t2i_n2_hps_anime_00498_s0.jpg",
+    "prompt": "Portrait of a cat astronaut with Japanese samurai helmets."
    },
    {
     "src": "assets/gallery/t2i_n2_hps_concept-art_00160_s0.jpg",
@@ -198,6 +198,10 @@ window.GALLERY = {
    }
   ],
   "n1": [
+   {
+    "src": "assets/gallery/t2i_n1_oneig_text_190_s2.jpg",
+    "prompt": "Please depict the phrase \"Stay Wild, Stay Free, Let the Streets Tell Your Story\" in wildstyle graffiti, blending electric blues and fiery reds, set along an urban underpass wall."
+   },
    {
     "src": "assets/gallery/t2i_n1_hps_anime_00124_s0.jpg",
     "prompt": "Up close portrait of Mr. Bean's face."
@@ -207,92 +211,88 @@ window.GALLERY = {
     "prompt": "A battle-hardened male warrior stands tall, his blood-drenched face and determined eyes reflecting fierce resolve. He grips an intricately decorated sword, its hilt gleaming in the dim light. The Baroque style fills the scene, with dramatic lighting casting deep shadows on his worn features and intricate armor textures."
    },
    {
-    "src": "assets/gallery/t2i_n1_hps_anime_00153_s0.jpg",
-    "prompt": "The image is a medium shot of a highly detailed pencil-drawn black and white manga featuring the face of Alita by Yukito Kishiro."
-   },
-   {
-    "src": "assets/gallery/t2i_n1_oneig_text_190_s2.jpg",
-    "prompt": "Please depict the phrase \"Stay Wild, Stay Free, Let the Streets Tell Your Story\" in wildstyle graffiti, blending electric blues and fiery reds, set along an urban underpass wall."
+    "src": "assets/gallery/t2i_n1_oneig_human_129_s0.jpg",
+    "prompt": "Rendered in a timeless vintage style, a dramatic encounter between good and evil comes to life. Amidst blazing flames and swirling dark smoke, a valiant warrior faces a formidable figure embodying chaos and ruin. This vivid depiction captures raw intensity and enigma through meticulous artistry, featuring lifelike representations of real people."
    },
    {
     "src": "assets/gallery/t2i_n1_oneig_text_057_s0.jpg",
     "prompt": "The poster titled as \"Galaxy Defender: The Final Battle\" depicts an armored astronaut amidst the chaos of interstellar war, on a planet that's on the verge of shattering."
    },
    {
-    "src": "assets/gallery/t2i_n1_oneig_anime_192_s0.jpg",
-    "prompt": "An animated character with large, expressive blue eyes and short, dark hair displays determination, dressed in a fitted green uniform suggesting protective gear. Their intense gaze pierces through the swirling, dynamic sparks and streaks of blue and turquoise energy in the background, hinting at movement and power. Bright lighting enhances the contrast against the backdrop. This image is rendered entirely in the vivid style reminiscent of anime and Pixar animation."
-   },
-   {
-    "src": "assets/gallery/t2i_n1_oneig_human_129_s0.jpg",
-    "prompt": "Rendered in a timeless vintage style, a dramatic encounter between good and evil comes to life. Amidst blazing flames and swirling dark smoke, a valiant warrior faces a formidable figure embodying chaos and ruin. This vivid depiction captures raw intensity and enigma through meticulous artistry, featuring lifelike representations of real people."
-   },
-   {
-    "src": "assets/gallery/t2i_n1_oneig_text_192_s0.jpg",
-    "prompt": "Generate a graffiti tag of \"Street Soul\", combining geometric patterns and bright neon hues, painted across a graffiti-filled skatepark ramp."
-   },
-   {
-    "src": "assets/gallery/t2i_n1_oneig_text_188_s0.jpg",
-    "prompt": "Let's imagine a graffiti mural where \"Dream Big\" is written in playful bubble letters, filled with rainbow gradients, framed by a city rooftop background."
-   },
-   {
-    "src": "assets/gallery/t2i_n1_oneig_text_100_s1.jpg",
-    "prompt": "Inside a framed text box displaying \"Achievement unlocked: Master of Shadows\", create pixel art of a rogue character blending seamlessly into a dark alley, his hooded figure hidden within the shadows."
-   },
-   {
-    "src": "assets/gallery/t2i_n1_hps_anime_00144_s0.jpg",
-    "prompt": "A dog wearing a business suit smoking a cigar in a cinematic style."
-   },
-   {
-    "src": "assets/gallery/t2i_n1_hps_anime_00064_s0.jpg",
-    "prompt": "Portrait of an ape wearing an astronaut helmet."
-   },
-   {
-    "src": "assets/gallery/t2i_n1_oneig_anime_202_s0.jpg",
-    "prompt": "A powerful, muscular character resembles a rabbit warrior, featuring long ears and a mask-like white face with intense red eyes and sharp teeth. The purple body showcases intricate muscles, adorned with battle-damaged yellow pants, white gloves, and boots. The dramatic sky surrounds them with swirling pink and purple energy blasts amidst scattered clouds as the character leaps forward with clenched fists, highlighting intense combat. The entire scene is depicted in a style reminiscent of graffiti, capturing a vivid moment of action."
-   },
-   {
-    "src": "assets/gallery/t2i_n1_oneig_anime_238_s2.jpg",
-    "prompt": "Green tea ice cubes float in milk, each with a distinct ink pattern. The surface appears smooth and glass-like, enhancing the realistic feel and inviting a tactile experience. The entire scene is depicted in 3d rendering."
-   },
-   {
-    "src": "assets/gallery/t2i_n1_oneig_human_010_s0.jpg",
-    "prompt": "A silhouette of a boy and girl parting ways alone at sunset on a city street path. The image should be rendered in a lifelike, true-to-reality style, capturing the authentic essence of the scene."
-   },
-   {
-    "src": "assets/gallery/t2i_n1_hps_anime_00071_s0.jpg",
-    "prompt": "Two Sesame Street characters, Ernie and Bert, standing close to each other and looking towards the camera."
-   },
-   {
-    "src": "assets/gallery/t2i_n1_hps_anime_00101_s0.jpg",
-    "prompt": "A beaver in formal attire stands next to a stack of books in a library."
-   },
-   {
     "src": "assets/gallery/t2i_n1_oneig_object_107_s0.jpg",
     "prompt": "A wedding gift wrapped in pearl-white paper is tied with a blush satin ribbon and topped with a large bow. It sits on an antique wooden table, where soft lighting accentuates the elegant wrapping and ribbon texture."
-   },
-   {
-    "src": "assets/gallery/t2i_n1_oneig_text_185_s0.jpg",
-    "prompt": "Paint a dynamic graffiti artwork where the word \"Freedom\" bursts with bold lines and neon spray textures on a weathered brick wall."
    },
    {
     "src": "assets/gallery/t2i_n1_hps_concept-art_00058_s0.jpg",
     "prompt": "A full samurai armor is worn by Spiderman, with fantastic details on the eyes and face, created by various artists trending on multiple art platforms."
    },
    {
+    "src": "assets/gallery/t2i_n1_hps_anime_00153_s0.jpg",
+    "prompt": "The image is a medium shot of a highly detailed pencil-drawn black and white manga featuring the face of Alita by Yukito Kishiro."
+   },
+   {
+    "src": "assets/gallery/t2i_n1_oneig_text_192_s0.jpg",
+    "prompt": "Generate a graffiti tag of \"Street Soul\", combining geometric patterns and bright neon hues, painted across a graffiti-filled skatepark ramp."
+   },
+   {
+    "src": "assets/gallery/t2i_n1_oneig_anime_192_s0.jpg",
+    "prompt": "An animated character with large, expressive blue eyes and short, dark hair displays determination, dressed in a fitted green uniform suggesting protective gear. Their intense gaze pierces through the swirling, dynamic sparks and streaks of blue and turquoise energy in the background, hinting at movement and power. Bright lighting enhances the contrast against the backdrop. This image is rendered entirely in the vivid style reminiscent of anime and Pixar animation."
+   },
+   {
+    "src": "assets/gallery/t2i_n1_oneig_human_010_s0.jpg",
+    "prompt": "A silhouette of a boy and girl parting ways alone at sunset on a city street path. The image should be rendered in a lifelike, true-to-reality style, capturing the authentic essence of the scene."
+   },
+   {
     "src": "assets/gallery/t2i_n1_hps_concept-art_00348_s0.jpg",
     "prompt": "A concept art style photograph of a cute little creature with big eyes, in atmospheric low lighting, by Greg Rutkowski."
+   },
+   {
+    "src": "assets/gallery/t2i_n1_oneig_text_188_s0.jpg",
+    "prompt": "Let's imagine a graffiti mural where \"Dream Big\" is written in playful bubble letters, filled with rainbow gradients, framed by a city rooftop background."
+   },
+   {
+    "src": "assets/gallery/t2i_n1_hps_anime_00144_s0.jpg",
+    "prompt": "A dog wearing a business suit smoking a cigar in a cinematic style."
+   },
+   {
+    "src": "assets/gallery/t2i_n1_oneig_anime_202_s0.jpg",
+    "prompt": "A powerful, muscular character resembles a rabbit warrior, featuring long ears and a mask-like white face with intense red eyes and sharp teeth. The purple body showcases intricate muscles, adorned with battle-damaged yellow pants, white gloves, and boots. The dramatic sky surrounds them with swirling pink and purple energy blasts amidst scattered clouds as the character leaps forward with clenched fists, highlighting intense combat. The entire scene is depicted in a style reminiscent of graffiti, capturing a vivid moment of action."
    },
    {
     "src": "assets/gallery/t2i_n1_hps_concept-art_00148_s0.jpg",
     "prompt": "The image is a side profile painted portrait of Ryan Gosling as an arrogant, blonde elf ranger for a D&D or Gloomhaven campaign with an art nouveau style, vibrant color lines, backlit effect, and created by Kuvshinov, Krentz, and Gilleard."
    },
    {
+    "src": "assets/gallery/t2i_n1_oneig_text_100_s1.jpg",
+    "prompt": "Inside a framed text box displaying \"Achievement unlocked: Master of Shadows\", create pixel art of a rogue character blending seamlessly into a dark alley, his hooded figure hidden within the shadows."
+   },
+   {
+    "src": "assets/gallery/t2i_n1_hps_anime_00064_s0.jpg",
+    "prompt": "Portrait of an ape wearing an astronaut helmet."
+   },
+   {
+    "src": "assets/gallery/t2i_n1_oneig_anime_238_s2.jpg",
+    "prompt": "Green tea ice cubes float in milk, each with a distinct ink pattern. The surface appears smooth and glass-like, enhancing the realistic feel and inviting a tactile experience. The entire scene is depicted in 3d rendering."
+   },
+   {
     "src": "assets/gallery/t2i_n1_hps_concept-art_00101_s0.jpg",
     "prompt": "A neon-colored frog in a cyberpunk setting."
    },
    {
+    "src": "assets/gallery/t2i_n1_oneig_text_185_s0.jpg",
+    "prompt": "Paint a dynamic graffiti artwork where the word \"Freedom\" bursts with bold lines and neon spray textures on a weathered brick wall."
+   },
+   {
+    "src": "assets/gallery/t2i_n1_hps_anime_00071_s0.jpg",
+    "prompt": "Two Sesame Street characters, Ernie and Bert, standing close to each other and looking towards the camera."
+   },
+   {
     "src": "assets/gallery/t2i_n1_hps_concept-art_00062_s0.jpg",
     "prompt": "Portrait of a male furry anthro Blue wolf fursona wearing black cyberpunk clothes in a city at night while it rains."
+   },
+   {
+    "src": "assets/gallery/t2i_n1_hps_anime_00101_s0.jpg",
+    "prompt": "A beaver in formal attire stands next to a stack of books in a library."
    }
   ]
  },
@@ -304,19 +304,14 @@ window.GALLERY = {
     "prompt": "A detailed and heartwarming wildlife photograph capturing a mother bird tenderly feeding her chicks in a cozy nest. The mother bird gently places food into the wide-open beaks of her chirping chicks, who eagerly await their meal. Her feathers are soft and fluffy, and she has a gentle, attentive expression. The chicks have small, round heads with wide-open beaks and big, curious eyes. The nest is lined with soft grass and twigs, and the background features a blurred forest scene with dappled sunlight filtering through the leaves. The photo has a natural, documentary style. A close-up shot from a slightly elevated angle, focusing on the interaction between the mother bird and her chicks."
    },
    {
-    "src": "assets/gallery/t2v_n4_d92_s1.mp4",
-    "poster": "assets/gallery/t2v_n4_d92_s1.jpg",
-    "prompt": "A macro shot of a man in an antique scuba helmet with dark glass lenses, walking out of a colorful flower bed. The man's weathered face and rugged hands are clearly visible through the helmet. His posture is slightly stooped, and he appears to be in deep concentration. The flower bed is filled with a variety of blooming flowers, their petals soft and vibrant, creating a lush and vivid backdrop. The camera angle is from below, capturing the man's entire figure as he emerges from the flowers, with the petals gently falling around him. The image has a vintage, almost nostalgic quality, with a focus on the intricate details of both the man and the flowers. A macro shot with a slightly downward angle."
-   },
-   {
     "src": "assets/gallery/t2v_n4_m157_s3.mp4",
     "poster": "assets/gallery/t2v_n4_m157_s3.jpg",
     "prompt": "A guitar is being swallowed by a volcano and engulfed in magma."
    },
    {
-    "src": "assets/gallery/t2v_n4_m192_s2.mp4",
-    "poster": "assets/gallery/t2v_n4_m192_s2.jpg",
-    "prompt": "A pair of lovebirds preening each other's feathers."
+    "src": "assets/gallery/t2v_n4_g66_s4.mp4",
+    "poster": "assets/gallery/t2v_n4_g66_s4.jpg",
+    "prompt": "A single sea turtle swims through a bright coral reef under clear tropical water, captured in high‑definition with realistic caustics and vibrant cinematic color. At first the turtle glides slowly above branching corals, flippers moving in calm, steady strokes. Then it dips downward to pass through a coral arch, shell catching flickers of sunlight. Finally it ascends toward the surface and turns, silhouetted against a wide blue expanse as bubbles rise and the reef fades into the distance. Rendered in cinematic 4K HDR with a stabilized camera, rich color grading, and clean, realistic textures throughout."
    },
    {
     "src": "assets/gallery/t2v_n4_m204_s2.mp4",
@@ -324,29 +319,19 @@ window.GALLERY = {
     "prompt": "a woman smiles and winks"
    },
    {
-    "src": "assets/gallery/t2v_n4_m220_s4.mp4",
-    "poster": "assets/gallery/t2v_n4_m220_s4.jpg",
-    "prompt": "The person's nose scrunched up in distaste as he tasted something sour."
-   },
-   {
-    "src": "assets/gallery/t2v_n4_m362_s4.mp4",
-    "poster": "assets/gallery/t2v_n4_m362_s4.jpg",
-    "prompt": "A horse accelerating out of the starting gate at the beginning of a race."
-   },
-   {
-    "src": "assets/gallery/t2v_n4_m370_s4.mp4",
-    "poster": "assets/gallery/t2v_n4_m370_s4.jpg",
-    "prompt": "low-fi handheld camera footage of a man transforming into a superhero, set in the forest of the Pacific Northwest"
-   },
-   {
-    "src": "assets/gallery/t2v_n4_m623_s4.mp4",
-    "poster": "assets/gallery/t2v_n4_m623_s4.jpg",
-    "prompt": "A person walking through a field of floating lanterns that light up with each step."
+    "src": "assets/gallery/t2v_n4_g50_s3.mp4",
+    "poster": "assets/gallery/t2v_n4_g50_s3.jpg",
+    "prompt": "A lone snowboarder in a bright red jacket stands on a pristine alpine ridge under a vast aurora‑lit night sky, rendered in crisp 4K, cinematic contrast, and sparkling snow texture. At first the rider is motionless, board planted vertically beside them while icy peaks glow in moonlight. Then they clip into the board and lean forward, testing the edge as powder drifts in the air. Finally they carve down the slope in one smooth descent, leaving a clean ribbon trail between frosted pines and distant starlit valleys. Shot with a 35mm cinematic look, high dynamic range, subtle film grain, and crisp detail in every highlight and shadow."
    },
    {
     "src": "assets/gallery/t2v_n4_m726_s3.mp4",
     "poster": "assets/gallery/t2v_n4_m726_s3.jpg",
     "prompt": "Light passing through a fine glass sculpture, creating an intricate play of shadows and refracted colors on the surrounding surfaces."
+   },
+   {
+    "src": "assets/gallery/t2v_n4_g788_s3.mp4",
+    "poster": "assets/gallery/t2v_n4_g788_s3.jpg",
+    "prompt": "A cozy indoor setting with two pandas sitting on plush chairs, engaged in a thoughtful discussion about an academic paper. Both pandas have black patches around their eyes and are wearing small glasses perched on their snouts. They are hunched over a stack of papers filled with complex equations and graphs, occasionally pointing at sections and nodding in agreement. One panda is gesturing animatedly with a pen, while the other listens intently. The room is softly lit with warm, ambient lighting, creating a comfortable atmosphere for scholarly debate. Medium close-up view focusing on the pandas' expressions and gestures."
    },
    {
     "src": "assets/gallery/t2v_n4_m753_s3.mp4",
@@ -359,54 +344,19 @@ window.GALLERY = {
     "prompt": "A low-angle shot of a dancer leaping gracefully into the air, making their movement appear even more dynamic and powerful."
    },
    {
-    "src": "assets/gallery/t2v_n4_m762_s3.mp4",
-    "poster": "assets/gallery/t2v_n4_m762_s3.jpg",
-    "prompt": "A first-person experience of walking through a vibrant market, with colorful stalls and the sounds of vendors all around."
-   },
-   {
-    "src": "assets/gallery/t2v_n4_m882_s3.mp4",
-    "poster": "assets/gallery/t2v_n4_m882_s3.jpg",
-    "prompt": "A mother dog gently picks up a piece of meat and carefully places it in her puppy's bowl, her eyes filled with warmth and care as she watches her little one eat."
-   },
-   {
-    "src": "assets/gallery/t2v_n4_g50_s3.mp4",
-    "poster": "assets/gallery/t2v_n4_g50_s3.jpg",
-    "prompt": "A lone snowboarder in a bright red jacket stands on a pristine alpine ridge under a vast aurora‑lit night sky, rendered in crisp 4K, cinematic contrast, and sparkling snow texture. At first the rider is motionless, board planted vertically beside them while icy peaks glow in moonlight. Then they clip into the board and lean forward, testing the edge as powder drifts in the air. Finally they carve down the slope in one smooth descent, leaving a clean ribbon trail between frosted pines and distant starlit valleys. Shot with a 35mm cinematic look, high dynamic range, subtle film grain, and crisp detail in every highlight and shadow."
-   },
-   {
-    "src": "assets/gallery/t2v_n4_g66_s4.mp4",
-    "poster": "assets/gallery/t2v_n4_g66_s4.jpg",
-    "prompt": "A single sea turtle swims through a bright coral reef under clear tropical water, captured in high‑definition with realistic caustics and vibrant cinematic color. At first the turtle glides slowly above branching corals, flippers moving in calm, steady strokes. Then it dips downward to pass through a coral arch, shell catching flickers of sunlight. Finally it ascends toward the surface and turns, silhouetted against a wide blue expanse as bubbles rise and the reef fades into the distance. Rendered in cinematic 4K HDR with a stabilized camera, rich color grading, and clean, realistic textures throughout."
-   },
-   {
-    "src": "assets/gallery/t2v_n4_g84_s4.mp4",
-    "poster": "assets/gallery/t2v_n4_g84_s4.jpg",
-    "prompt": "A solitary figure in a long coat walks through a snowy street of traditional wooden houses lit by warm lanterns, captured in film‑quality 4K with falling snow and rich contrast. At first the person stands beneath an eave, watching snowflakes drift past the lantern glow. Then they step out and begin walking down the narrow lane, footprints forming in fresh powder. Finally they stop at a small bridge and look over the canal, lantern reflections trembling in dark water beneath the softly lit night. Ultra‑high‑definition, film‑grade lighting and depth‑of‑field keep the subject sharp while the beautiful background stays luminous."
-   },
-   {
-    "src": "assets/gallery/t2v_n4_g349_s4.mp4",
-    "poster": "assets/gallery/t2v_n4_g349_s4.jpg",
-    "prompt": "A romantic close-up of two people kissing passionately. They are standing outdoors under a softly lit streetlamp at night. Both individuals have their eyes closed, leaning into each other with gentle expressions of affection. The man has short brown hair and is wearing a casual shirt, while the woman has shoulder-length blonde hair and is dressed in a flowy evening gown. Their arms are wrapped around each other, pulling them closer together. The background shows blurred city lights and buildings, adding to the intimate atmosphere. The scene captures the moment of deep connection between them, with a soft focus and warm lighting."
-   },
-   {
     "src": "assets/gallery/t2v_n4_g420_s2.mp4",
     "poster": "assets/gallery/t2v_n4_g420_s2.jpg",
     "prompt": "A realistic, close-up view of a large brown bear standing on all fours in a dense forest. The bear's fur is shaggy and brown, with patches of lighter color around its muzzle. It sniffs the air intently, its nostrils flaring as it searches for scents of food. Its ears are perked up, and its body language conveys a sense of alertness and curiosity. The background shows tall trees and lush greenery, adding to the immersive forest atmosphere. The camera remains static, capturing the bear's focused and natural behavior."
    },
    {
-    "src": "assets/gallery/t2v_n4_g664_s2.mp4",
-    "poster": "assets/gallery/t2v_n4_g664_s2.jpg",
-    "prompt": "In a surrealistic style, a well-dressed couple in formal evening wear finds themselves walking home under a heavy downpour. They hold colorful, oversized umbrellas to shield themselves from the rain. The man wears a classic black tuxedo with a bow tie, while the woman is adorned in a flowing, elegant red gown. Both have a dazed, dreamlike expression as they navigate through the rain, which appears almost magical and ethereal. The background is blurred, creating a sense of detachment from reality, with faintly visible city lights and buildings in the distance. The scene is captured in a medium close-up, focusing on the couple's faces and their umbrellas."
+    "src": "assets/gallery/t2v_n4_d92_s1.mp4",
+    "poster": "assets/gallery/t2v_n4_d92_s1.jpg",
+    "prompt": "A macro shot of a man in an antique scuba helmet with dark glass lenses, walking out of a colorful flower bed. The man's weathered face and rugged hands are clearly visible through the helmet. His posture is slightly stooped, and he appears to be in deep concentration. The flower bed is filled with a variety of blooming flowers, their petals soft and vibrant, creating a lush and vivid backdrop. The camera angle is from below, capturing the man's entire figure as he emerges from the flowers, with the petals gently falling around him. The image has a vintage, almost nostalgic quality, with a focus on the intricate details of both the man and the flowers. A macro shot with a slightly downward angle."
    },
    {
-    "src": "assets/gallery/t2v_n4_g788_s3.mp4",
-    "poster": "assets/gallery/t2v_n4_g788_s3.jpg",
-    "prompt": "A cozy indoor setting with two pandas sitting on plush chairs, engaged in a thoughtful discussion about an academic paper. Both pandas have black patches around their eyes and are wearing small glasses perched on their snouts. They are hunched over a stack of papers filled with complex equations and graphs, occasionally pointing at sections and nodding in agreement. One panda is gesturing animatedly with a pen, while the other listens intently. The room is softly lit with warm, ambient lighting, creating a comfortable atmosphere for scholarly debate. Medium close-up view focusing on the pandas' expressions and gestures."
-   },
-   {
-    "src": "assets/gallery/t2v_n4_g973_s3.mp4",
-    "poster": "assets/gallery/t2v_n4_g973_s3.jpg",
-    "prompt": "A close-up front view of a cat positioned to the right of a dog. Both animals are facing forward, with the cat looking slightly towards the camera, exhibiting curious and alert expressions. The dog has a calm demeanor with its ears perked up. The scene focuses on their facial features and body language, emphasizing their interaction and proximity to each other. The background is blurred to maintain focus on the animals."
+    "src": "assets/gallery/t2v_n4_m623_s4.mp4",
+    "poster": "assets/gallery/t2v_n4_m623_s4.jpg",
+    "prompt": "A person walking through a field of floating lanterns that light up with each step."
    },
    {
     "src": "assets/gallery/t2v_n4_g977_s3.mp4",
@@ -414,9 +364,59 @@ window.GALLERY = {
     "prompt": "A serene front view of a large African elephant standing majestically on the left side of the frame, with a curious cow positioned slightly to the right. The elephant has its trunk curled up and a calm, gentle expression. The cow is facing forward, ears perked up, and looking attentively at the elephant. Both animals are set against a lush green savanna backdrop with tall grass swaying gently in the breeze. The scene captures a peaceful moment between these two majestic creatures. Medium close-up shot focusing on the interaction between the elephant and the cow."
    },
    {
+    "src": "assets/gallery/t2v_n4_m370_s4.mp4",
+    "poster": "assets/gallery/t2v_n4_m370_s4.jpg",
+    "prompt": "low-fi handheld camera footage of a man transforming into a superhero, set in the forest of the Pacific Northwest"
+   },
+   {
+    "src": "assets/gallery/t2v_n4_g664_s2.mp4",
+    "poster": "assets/gallery/t2v_n4_g664_s2.jpg",
+    "prompt": "In a surrealistic style, a well-dressed couple in formal evening wear finds themselves walking home under a heavy downpour. They hold colorful, oversized umbrellas to shield themselves from the rain. The man wears a classic black tuxedo with a bow tie, while the woman is adorned in a flowing, elegant red gown. Both have a dazed, dreamlike expression as they navigate through the rain, which appears almost magical and ethereal. The background is blurred, creating a sense of detachment from reality, with faintly visible city lights and buildings in the distance. The scene is captured in a medium close-up, focusing on the couple's faces and their umbrellas."
+   },
+   {
+    "src": "assets/gallery/t2v_n4_m362_s4.mp4",
+    "poster": "assets/gallery/t2v_n4_m362_s4.jpg",
+    "prompt": "A horse accelerating out of the starting gate at the beginning of a race."
+   },
+   {
+    "src": "assets/gallery/t2v_n4_m762_s3.mp4",
+    "poster": "assets/gallery/t2v_n4_m762_s3.jpg",
+    "prompt": "A first-person experience of walking through a vibrant market, with colorful stalls and the sounds of vendors all around."
+   },
+   {
+    "src": "assets/gallery/t2v_n4_g349_s4.mp4",
+    "poster": "assets/gallery/t2v_n4_g349_s4.jpg",
+    "prompt": "A romantic close-up of two people kissing passionately. They are standing outdoors under a softly lit streetlamp at night. Both individuals have their eyes closed, leaning into each other with gentle expressions of affection. The man has short brown hair and is wearing a casual shirt, while the woman has shoulder-length blonde hair and is dressed in a flowy evening gown. Their arms are wrapped around each other, pulling them closer together. The background shows blurred city lights and buildings, adding to the intimate atmosphere. The scene captures the moment of deep connection between them, with a soft focus and warm lighting."
+   },
+   {
+    "src": "assets/gallery/t2v_n4_g973_s3.mp4",
+    "poster": "assets/gallery/t2v_n4_g973_s3.jpg",
+    "prompt": "A close-up front view of a cat positioned to the right of a dog. Both animals are facing forward, with the cat looking slightly towards the camera, exhibiting curious and alert expressions. The dog has a calm demeanor with its ears perked up. The scene focuses on their facial features and body language, emphasizing their interaction and proximity to each other. The background is blurred to maintain focus on the animals."
+   },
+   {
+    "src": "assets/gallery/t2v_n4_m220_s4.mp4",
+    "poster": "assets/gallery/t2v_n4_m220_s4.jpg",
+    "prompt": "The person's nose scrunched up in distaste as he tasted something sour."
+   },
+   {
+    "src": "assets/gallery/t2v_n4_m192_s2.mp4",
+    "poster": "assets/gallery/t2v_n4_m192_s2.jpg",
+    "prompt": "A pair of lovebirds preening each other's feathers."
+   },
+   {
     "src": "assets/gallery/t2v_n4_m846_s4.mp4",
     "poster": "assets/gallery/t2v_n4_m846_s4.jpg",
     "prompt": "A handheld perspective of someone hiking up a rocky trail, with the camera shaking slightly to mimic the rugged terrain."
+   },
+   {
+    "src": "assets/gallery/t2v_n4_m882_s3.mp4",
+    "poster": "assets/gallery/t2v_n4_m882_s3.jpg",
+    "prompt": "A mother dog gently picks up a piece of meat and carefully places it in her puppy's bowl, her eyes filled with warmth and care as she watches her little one eat."
+   },
+   {
+    "src": "assets/gallery/t2v_n4_g84_s4.mp4",
+    "poster": "assets/gallery/t2v_n4_g84_s4.jpg",
+    "prompt": "A solitary figure in a long coat walks through a snowy street of traditional wooden houses lit by warm lanterns, captured in film‑quality 4K with falling snow and rich contrast. At first the person stands beneath an eave, watching snowflakes drift past the lantern glow. Then they step out and begin walking down the narrow lane, footprints forming in fresh powder. Finally they stop at a small bridge and look over the canal, lantern reflections trembling in dark water beneath the softly lit night. Ultra‑high‑definition, film‑grade lighting and depth‑of‑field keep the subject sharp while the beautiful background stays luminous."
    }
   ],
   "n2": [
@@ -426,9 +426,29 @@ window.GALLERY = {
     "prompt": "Several giant wooly mammoths approach treading through a snowy meadow, their long wooly fur lightly blows in the wind as they walk, snow covered trees and dramatic snow capped mountains in the distance, mid afternoon light with wispy clouds and a sun high in the distance creates a warm glow, the low camera view is stunning capturing the large furry mammal with beautiful photography, depth of field."
    },
    {
+    "src": "assets/gallery/t2v_n2_m28_s0.mp4",
+    "poster": "assets/gallery/t2v_n2_m28_s0.jpg",
+    "prompt": "The story of a robot’s life in a cyberpunk setting."
+   },
+   {
     "src": "assets/gallery/t2v_n2_m3_s0.mp4",
     "poster": "assets/gallery/t2v_n2_m3_s0.jpg",
     "prompt": "Drone view of waves crashing against the rugged cliffs along Big Sur’s garay point beach. The crashing blue waters create white-tipped waves, while the golden light of the setting sun illuminates the rocky shore. A small island with a lighthouse sits in the distance, and green shrubbery covers the cliff’s edge. The steep drop from the road down to the beach is a dramatic feat, with the cliff’s edges jutting out over the sea. This is a view that captures the raw beauty of the coast and the rugged landscape of the Pacific Coast Highway."
+   },
+   {
+    "src": "assets/gallery/t2v_n2_m91_s0.mp4",
+    "poster": "assets/gallery/t2v_n2_m91_s0.jpg",
+    "prompt": "A close up portrait of a woman lit by the side, the camera pulls back."
+   },
+   {
+    "src": "assets/gallery/t2v_n2_m68_s0.mp4",
+    "poster": "assets/gallery/t2v_n2_m68_s0.jpg",
+    "prompt": "The rabbit who reads the newspaper and wears glasses"
+   },
+   {
+    "src": "assets/gallery/t2v_n2_m202_s0.mp4",
+    "poster": "assets/gallery/t2v_n2_m202_s0.jpg",
+    "prompt": "A silver sedan gracefully glides around a sharp corner on a scenic mountain road."
    },
    {
     "src": "assets/gallery/t2v_n2_m6_s0.mp4",
@@ -436,14 +456,29 @@ window.GALLERY = {
     "prompt": "This close-up shot of a Victoria crowned pigeon showcases its striking blue plumage and red chest. Its crest is made of delicate, lacy feathers, while its eye is a striking red color. The bird’s head is tilted slightly to the side, giving the impression of it looking regal and majestic. The background is blurred, drawing attention to the bird’s striking appearance."
    },
    {
-    "src": "assets/gallery/t2v_n2_m32_s0.mp4",
-    "poster": "assets/gallery/t2v_n2_m32_s0.jpg",
-    "prompt": "A litter of golden retriever puppies playing in the snow. Their heads pop out of the snow, covered in."
+    "src": "assets/gallery/t2v_n2_m254_s0.mp4",
+    "poster": "assets/gallery/t2v_n2_m254_s0.jpg",
+    "prompt": "Camera tracking shot. A man walking down a city street, holding a coffee cup in his hand. He is wearing a dark suit and red tie."
    },
    {
-    "src": "assets/gallery/t2v_n2_m28_s0.mp4",
-    "poster": "assets/gallery/t2v_n2_m28_s0.jpg",
-    "prompt": "The story of a robot’s life in a cyberpunk setting."
+    "src": "assets/gallery/t2v_n2_m746_s0.mp4",
+    "poster": "assets/gallery/t2v_n2_m746_s0.jpg",
+    "prompt": "A thin sheet of ice on a lake cracking and breaking as the sun warms it, creating a mosaic of shifting patterns."
+   },
+   {
+    "src": "assets/gallery/t2v_n2_m125_s0.mp4",
+    "poster": "assets/gallery/t2v_n2_m125_s0.jpg",
+    "prompt": "a metal skull growing muscle tendon and flesh"
+   },
+   {
+    "src": "assets/gallery/t2v_n2_m47_s0.mp4",
+    "poster": "assets/gallery/t2v_n2_m47_s0.jpg",
+    "prompt": "A Samoyed and a Golden Retriever dog are playfully romping through a futuristic neon city at night. The neon lights emitted from the nearby buildings glistens off of their fur."
+   },
+   {
+    "src": "assets/gallery/t2v_n2_m749_s0.mp4",
+    "poster": "assets/gallery/t2v_n2_m749_s0.jpg",
+    "prompt": "An arc shot around a couple standing under a cherry blossom tree, petals falling around them as they embrace."
    },
    {
     "src": "assets/gallery/t2v_n2_m23_s0.mp4",
@@ -456,14 +491,9 @@ window.GALLERY = {
     "prompt": "Step-printing scene of a person running, cinematic film shot in 35mm."
    },
    {
-    "src": "assets/gallery/t2v_n2_m47_s0.mp4",
-    "poster": "assets/gallery/t2v_n2_m47_s0.jpg",
-    "prompt": "A Samoyed and a Golden Retriever dog are playfully romping through a futuristic neon city at night. The neon lights emitted from the nearby buildings glistens off of their fur."
-   },
-   {
-    "src": "assets/gallery/t2v_n2_m68_s0.mp4",
-    "poster": "assets/gallery/t2v_n2_m68_s0.jpg",
-    "prompt": "The rabbit who reads the newspaper and wears glasses"
+    "src": "assets/gallery/t2v_n2_m32_s0.mp4",
+    "poster": "assets/gallery/t2v_n2_m32_s0.jpg",
+    "prompt": "A litter of golden retriever puppies playing in the snow. Their heads pop out of the snow, covered in."
    },
    {
     "src": "assets/gallery/t2v_n2_m57_s0.mp4",
@@ -471,24 +501,14 @@ window.GALLERY = {
     "prompt": "Give me a cappuccino."
    },
    {
+    "src": "assets/gallery/t2v_n2_m755_s0.mp4",
+    "poster": "assets/gallery/t2v_n2_m755_s0.jpg",
+    "prompt": "A low-angle view of a majestic lion standing on a rocky outcrop, looking regal and powerful against the horizon."
+   },
+   {
     "src": "assets/gallery/t2v_n2_m61_s0.mp4",
     "poster": "assets/gallery/t2v_n2_m61_s0.jpg",
     "prompt": "Little boy riding his bike in the garden through the changing seasons of fall, winter, spring and summer."
-   },
-   {
-    "src": "assets/gallery/t2v_n2_m91_s0.mp4",
-    "poster": "assets/gallery/t2v_n2_m91_s0.jpg",
-    "prompt": "A close up portrait of a woman lit by the side, the camera pulls back."
-   },
-   {
-    "src": "assets/gallery/t2v_n2_m107_s0.mp4",
-    "poster": "assets/gallery/t2v_n2_m107_s0.jpg",
-    "prompt": "A man standing in front of a burning building giving the 'thumbs up' sign."
-   },
-   {
-    "src": "assets/gallery/t2v_n2_m125_s0.mp4",
-    "poster": "assets/gallery/t2v_n2_m125_s0.jpg",
-    "prompt": "a metal skull growing muscle tendon and flesh"
    },
    {
     "src": "assets/gallery/t2v_n2_m175_s0.mp4",
@@ -496,24 +516,9 @@ window.GALLERY = {
     "prompt": "An orange cat jumps onto a kitchen counter after seeing butter there."
    },
    {
-    "src": "assets/gallery/t2v_n2_m203_s0.mp4",
-    "poster": "assets/gallery/t2v_n2_m203_s0.jpg",
-    "prompt": "A cyclist powering up a steep hill in a road race."
-   },
-   {
-    "src": "assets/gallery/t2v_n2_m202_s0.mp4",
-    "poster": "assets/gallery/t2v_n2_m202_s0.jpg",
-    "prompt": "A silver sedan gracefully glides around a sharp corner on a scenic mountain road."
-   },
-   {
-    "src": "assets/gallery/t2v_n2_m254_s0.mp4",
-    "poster": "assets/gallery/t2v_n2_m254_s0.jpg",
-    "prompt": "Camera tracking shot. A man walking down a city street, holding a coffee cup in his hand. He is wearing a dark suit and red tie."
-   },
-   {
-    "src": "assets/gallery/t2v_n2_m321_s0.mp4",
-    "poster": "assets/gallery/t2v_n2_m321_s0.jpg",
-    "prompt": "A little child let out a big yawn"
+    "src": "assets/gallery/t2v_n2_m107_s0.mp4",
+    "poster": "assets/gallery/t2v_n2_m107_s0.jpg",
+    "prompt": "A man standing in front of a burning building giving the 'thumbs up' sign."
    },
    {
     "src": "assets/gallery/t2v_n2_m382_s0.mp4",
@@ -521,24 +526,19 @@ window.GALLERY = {
     "prompt": "a white and orange tabby alley cat is seen darting across a back street alley in a heavy rain, looking for shelter"
    },
    {
-    "src": "assets/gallery/t2v_n2_m755_s0.mp4",
-    "poster": "assets/gallery/t2v_n2_m755_s0.jpg",
-    "prompt": "A low-angle view of a majestic lion standing on a rocky outcrop, looking regal and powerful against the horizon."
-   },
-   {
-    "src": "assets/gallery/t2v_n2_m749_s0.mp4",
-    "poster": "assets/gallery/t2v_n2_m749_s0.jpg",
-    "prompt": "An arc shot around a couple standing under a cherry blossom tree, petals falling around them as they embrace."
-   },
-   {
-    "src": "assets/gallery/t2v_n2_m746_s0.mp4",
-    "poster": "assets/gallery/t2v_n2_m746_s0.jpg",
-    "prompt": "A thin sheet of ice on a lake cracking and breaking as the sun warms it, creating a mosaic of shifting patterns."
+    "src": "assets/gallery/t2v_n2_m203_s0.mp4",
+    "poster": "assets/gallery/t2v_n2_m203_s0.jpg",
+    "prompt": "A cyclist powering up a steep hill in a road race."
    },
    {
     "src": "assets/gallery/t2v_n2_d79_s0.mp4",
     "poster": "assets/gallery/t2v_n2_d79_s0.jpg",
     "prompt": "A vibrant and lively vlog-style photo of a corgi in tropical Maui, showcasing the dog energetically filming itself on a sandy beach. The corgi stands on the shore, one paw slightly lifted, with a joyful and curious expression. It wears a colorful collar and a small backpack camera slung over its neck. The background features a lush, palm-fringed beach with clear turquoise waters and a bright blue sky. The photo has a warm, natural lighting effect, capturing the corgi from a slightly elevated angle, emphasizing its playful and adventurous spirit."
+   },
+   {
+    "src": "assets/gallery/t2v_n2_m321_s0.mp4",
+    "poster": "assets/gallery/t2v_n2_m321_s0.jpg",
+    "prompt": "A little child let out a big yawn"
    }
   ]
  }
